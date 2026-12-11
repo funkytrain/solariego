@@ -25,6 +25,7 @@ y salen con código 2.
   entorno         padrinos y testigos de una familia: quién tiene rango, si es normal, y cosas que llaman la atención
   nomenclator     lugar -> parroquias, diócesis por fechas (--anio), archivo; --arbol A [--emparejar|--asignar]; --validar
   tanda           validar assisted-requests.yaml, recoger resultados e inbox/ por ID, generar assisted-requests.md
+  navegador       modo navegador: sitios con su veredicto, los activados en navegador.yaml del registro y el cupo de hoy
   hoja-visita     juntar visitas.yaml de todos los proyectos en visitas/<archivo>.md (orden por fondo, libro, folio)
   solicitud-rc    borrador de solicitud de certificación literal al Registro Civil (solo fallecidos) en drafts/
   propuestas      cambios para Gramps por persona (afirmaciones.yaml + cambios_gramps) en arboles/<árbol>/propuestas/
@@ -190,6 +191,7 @@ def main(argv=None) -> int:
     s.add_argument("slug")
     s.add_argument("--cerrar", nargs=3, action="append", metavar=("ID", "ESTADO", "NOTA"),
                    help="cerrar una petición: estado resuelto|sin_resultado|descartado y una línea (repetible)")
+    s = sub.add_parser("navegador", help="Modo navegador: veredicto de cada sitio, los activados y el cupo de hoy")
     s = sub.add_parser("hoja-visita", help="Hojas de visita por archivo (visitas/<archivo>.md) desde los visitas.yaml")
     s.add_argument("archivo", nargs="?", help="clave del archivo (p. ej. ADP); sin ella, todas")
     s = sub.add_parser("solicitud-rc", help="Borrador de solicitud de certificación literal al Registro Civil")
@@ -313,6 +315,8 @@ def main(argv=None) -> int:
                                   dict(kv.split("=", 1) for kv in a.post) if a.post is not None else None)
         elif a.cmd == "tanda":
             r = asistido.tanda(a.slug, a.cerrar)
+        elif a.cmd == "navegador":
+            r = asistido.navegador()
         elif a.cmd == "hoja-visita":
             r = asistido.hoja_visita(a.archivo)
         elif a.cmd == "solicitud-rc":

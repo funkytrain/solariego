@@ -25,7 +25,8 @@ la decisión del usuario.
 4. **Inventario de registros** (`registros-espana.md`): para cada tipo que podría responder, anota:
    * si existe para ese lugar y periodo (pérdidas: guerras, incendios de 1936, traslados; compruébalo);
    * **cómo se llega**: material del usuario (ya está), autónomo (PARES, Internet Archive, BOE, webs abiertas
-     que admiten agentes), asistido (FamilySearch y sitios con cuenta o que excluyen agentes: **tanda**),
+     que admiten agentes), asistido (FamilySearch y sitios con cuenta o que excluyen agentes: **tanda**; en los
+     activados para el navegador, la petición la hace el agente: `modo-asistido.md` §1.1),
      visita (solo en sala: **hoja de visita** del archivo), solicitud (Registro Civil: **borrador**);
    * qué mostraría y a qué subpregunta sirve.
    * **Por la condición de la familia**: para las familias de la pregunta escribe una línea, «condición probable (por

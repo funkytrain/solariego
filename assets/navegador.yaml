@@ -1,0 +1,179 @@
+# Modo navegador: sitios en los que el agente puede hacer él mismo peticiones de una tanda, en el Chrome del usuario
+# (Claude in Chrome), con la sesión que el usuario deja iniciada. Veredicto según las condiciones de uso y robots.txt
+# leídos en la fecha de `revisado` (detalle y citas en references/fuentes-acceso.md §4).
+#
+#   veredicto: si        -> se puede activar en el navegador.yaml del registro
+#              no        -> nunca: condiciones que prohíben agentes o automatización, robots que excluyen a Claude,
+#                           CAPTCHA o protección antibots
+#              pendiente -> falta leer las condiciones; se lee y se cambia aquí antes de activarlo
+#   coincide: textos (en minúsculas) que, contenidos en el campo `sitio` de una petición, la asignan a este sitio.
+#   cupo_diario: fichas al día (si el sitio tiene cupo); `tanda` suma las `fichas` de las peticiones hechas hoy.
+#
+# Las webs cambian: si un sitio se comporta distinto de lo anotado, se actualiza la fila con la fecha.
+sitios:
+  raices-rv:
+    nombre: Raíces Reino de Valencia (índices sacramentales, con cuenta)
+    coincide: [raíces, raices]
+    veredicto: si
+    revisado: 2026-12-11
+    motivo: >-
+      Sin aviso legal ni condiciones en la parte pública; robots.txt solo cierra carpetas técnicas. Lo que haya
+      tras el inicio de sesión se mira la primera vez que se entra.
+    cupo_diario: 15
+  arxiu-girona:
+    nombre: Arxiu Diocesà de Girona (consulta en línea de sacramentales)
+    coincide: [arxiu diocesà de girona, arxiu diocesa de girona, archivo diocesano de girona, arxiuadg]
+    veredicto: si
+    revisado: 2026-12-11
+    motivo: >-
+      Nada sobre automatización ni IA; consulta gratuita de lo de más de 100 años; uso no comercial citando la
+      fuente; robots permite todo.
+  ahat:
+    nombre: AHAT, Arxiu en Línia (Tarragona, con cuenta)
+    coincide: [ahat, arxiu en línia, arxiu en linia]
+    veredicto: si
+    revisado: 2026-12-11
+    motivo: >-
+      Aviso legal limitado a uso personal o educativo y sin cesión a terceros; nada sobre automatización; robots
+      permite todo.
+  bv-defensa:
+    nombre: Biblioteca Virtual de Defensa (solo con JavaScript)
+    coincide: [biblioteca virtual de defensa]
+    veredicto: pendiente
+    revisado: 2026-12-11
+    motivo: >-
+      Sin cuenta; robots sin exclusión de Claude. La web estaba en mantenimiento y solo se leyó el aviso genérico del
+      Ministerio de Defensa (reutilización libre citando la fuente), que no la nombra: falta su aviso propio.
+  esperia:
+    nombre: eSPERIA, Gobierno de Canarias (solo con JavaScript)
+    coincide: [esperia]
+    veredicto: pendiente
+    revisado: 2026-12-11
+    motivo: >-
+      Sin cuenta; robots sin exclusión de Claude. No se llegó a la web; solo se leyó el aviso genérico del Gobierno de
+      Canarias, que no la nombra: falta su aviso propio.
+  adm-madrid:
+    nombre: Archivo Diocesano de Madrid, OPAC (solo con JavaScript)
+    coincide: [diocesano de madrid]
+    veredicto: pendiente
+    revisado: 2026-12-11
+    motivo: >-
+      Sin cuenta; aplicación JavaScript en una IP sin dominio, por HTTP. Ni la web de la archidiócesis (solo JavaScript)
+      ni el catálogo (conexión rechazada) se pudieron leer: sin condiciones leídas.
+  archivaweb:
+    nombre: "@rchivAWeb, Junta de Andalucía (lista de archivos con JavaScript)"
+    coincide: [archivaweb, "@rchivaweb"]
+    veredicto: si
+    revisado: 2026-12-11
+    motivo: >-
+      Sin cuenta para el catálogo; robots sin exclusión de Claude. Condiciones generales de uso (registerConditions):
+      uso personal y privado, citar la procedencia, respetar la interfaz de consulta; nada sobre automatización ni IA.
+      Los servicios con certificado o Cl@ve, nunca.
+  addo-palencia:
+    nombre: Archivo Diocesano de Palencia (archivo sacramental digital)
+    coincide: [diocesano de palencia, addo]
+    veredicto: pendiente
+    revisado: 2026-12-11
+    motivo: >-
+      Protección antibots (Imunify) y aviso legal sin leer (429). Leer el aviso desde el navegador; ante un
+      desafío, parar.
+  geneanet:
+    nombre: Geneanet
+    coincide: [geneanet]
+    veredicto: pendiente
+    revisado: 2026-12-11
+    motivo: >-
+      Condiciones no legibles (403); su §4.2.3 trata de robots. Que el usuario la lea antes.
+  familysearch:
+    nombre: FamilySearch
+    coincide: [familysearch]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      Condiciones del 2023-09-01 (Code of Conduct) prohíben usar software para descargar en bloque, raspar o
+      recoger información sin permiso escrito; la sanción puede ser perder el uso del sitio.
+  myheritage:
+    nombre: MyHeritage
+    coincide: [myheritage]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      Condiciones de abril de 2026 prohíben los agentes de IA y dar acceso a la cuenta a una herramienta de IA.
+  ancestry:
+    nombre: Ancestry
+    coincide: [ancestry]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      Condiciones de mayo de 2026 (leídas de segunda mano; la web da 403) prohíben el acceso que exceda el
+      «standard human use».
+  arxparrvalencia:
+    nombre: Índices sacramentales de arxparrvalencia.org
+    coincide: [arxparrvalencia]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      robots.txt excluye a ClaudeBot, Claude-Web y anthropic-ai.
+  genae:
+    nombre: Genae (índice de Cartagena-Murcia)
+    coincide: [genae, indexacionmurcia]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      robots.txt solo deja el buscador a Google y Bing.
+  hispana-bvpb:
+    nombre: Hispana y BVPB
+    coincide: [hispana, bvpb]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      robots.txt excluye a ClaudeBot, Claude-Web y anthropic-ai.
+  am-murcia:
+    nombre: Archivo Municipal de Murcia
+    coincide: [archivo municipal de murcia, archivo.murcia]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      robots.txt excluye a la skill.
+  culturanavarra:
+    nombre: culturanavarra.es
+    coincide: [culturanavarra]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      robots.txt excluye a ClaudeBot.
+  bdcyl:
+    nombre: Biblioteca Digital de Castilla y León
+    coincide: [castilla y león, castilla y leon, bdcyl]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      robots.txt excluye a ClaudeBot.
+  archivo-abierto:
+    nombre: Archivo Real y General de Navarra, Archivo Abierto
+    coincide: [archivo abierto]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      Desafío antibots y robots.txt con 403.
+  agrm:
+    nombre: Archivo General de la Región de Murcia
+    coincide: [agrm, archivo general de la región de murcia]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      CAPTCHA en la portada; robots bloquea fichas y resultados.
+  bne:
+    nombre: Biblioteca Digital Hispánica (BNE)
+    coincide: [biblioteca digital hispánica, bdh, bne]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      Verificación de seguridad (403) y robots que cierra todo.
+  ado-app:
+    nombre: App «Archivo Digital» del Archivo Diocesano de Orihuela
+    coincide: [archivo digital]
+    veredicto: "no"
+    revisado: 2026-12-11
+    motivo: >-
+      Es una aplicación, no una web: fuera del alcance del navegador.

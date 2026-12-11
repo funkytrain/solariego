@@ -60,6 +60,18 @@ lista de unas diez búsquedas como mucho, en el archivo `assisted-requests.md` d
    `T2-04-bautismo.jpg`.
 3. Dile «he hecho la tanda 2», y cuéntale lo que no salió.
 
+**Búsquedas que hace ella en tu navegador (opcional).** Algunas webs no prohíben que un agente busque por ti. En esas,
+la skill puede hacer las peticiones de la tanda en tu Chrome, con la sesión que tú dejas iniciada.
+
+- Necesita Claude in Chrome: se activa con `/chrome` o con `@browser` en Claude Code.
+- La skill trae una lista de sitios con el veredicto de cada uno, sacado de sus condiciones de uso y de su robots.txt.
+  Puedes verla con `gr.py navegador`.
+- Tú decides cuáles activar, en el archivo `navegador.yaml` de tu registro. Al principio no hay ninguno activado.
+- Los sitios cuyas condiciones lo prohíben no se pueden activar.
+- Esas peticiones aparecen aparte en la tanda: no tienes que buscarlas.
+- Mientras trabaja, la skill se limita a buscar y leer en una pestaña nueva: no escribe nada en la web, no abre árboles ni
+  perfiles, respeta el cupo diario y se para ante cualquier comprobación.
+
 **Lo que no aparece también cuenta.** Di siempre qué buscaste exactamente: en qué parroquias, en qué años y con qué grafías. Un
 «no está» sin eso no sirve para descartar nada.
 
@@ -159,6 +171,7 @@ Solo hacen falta si prefieres la línea de órdenes. Todas empiezan igual, desde
 |---|---|
 | `new <proyecto> --arbol <árbol> --titulo "…"` | Crear un proyecto |
 | `tanda <proyecto>` | Preparar la tanda o recoger lo que has hecho |
+| `navegador` | Ver los sitios del modo navegador, cuáles has activado y el cupo de hoy |
 | `hoja-visita [archivo]` | Preparar las hojas de visita |
 | `solicitud-rc <proyecto> …` | Borrador para el Registro Civil |
 | `inbox <proyecto>` | Ver lo que falta por procesar |

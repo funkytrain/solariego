@@ -37,7 +37,7 @@ Al final recibes un informe en PDF, con cada dato citado, y una lista de cambios
 |---|---|
 | **Audita** | Contrasta tu árbol con tus documentos: vínculos apoyados solo en un índice, fechas mal pasadas, partidas sin enlazar |
 | **Planifica** | Dice qué registros podrían responder, dónde están y si merece la pena seguir |
-| **Busca** | Por su cuenta donde se permite (PARES, Internet Archive, BOE). Para lo demás te prepara listas de búsquedas, hojas de visita a archivos y solicitudes al Registro Civil |
+| **Busca** | Por su cuenta donde se permite (PARES, Internet Archive, BOE). Para lo demás te prepara listas de búsquedas, hojas de visita a archivos y solicitudes al Registro Civil. Si tú lo activas, hace algunas de esas búsquedas en tu navegador |
 | **Lee** | Partidas en castellano, latín y valenciano, del siglo XVI al XX |
 | **Razona** | Clasifica cada vínculo como *probado*, *probable*, *posible* o *descartado*. Los padrinos y testigos le sirven para deducir dónde buscar |
 | **Se corrige** | Otro agente relee las partidas a ciegas y otro intenta echar abajo la conclusión antes de dártela |
@@ -80,7 +80,9 @@ Windows 10 con Python 3.14.
   los propone; los aplicas tú.
 - **No expone a los vivos.** Quien nació hace menos de 100 años y no consta como fallecido se trata como vivo: no se le
   investiga, ni sale en búsquedas, ni en lo que se comparte.
-- **No se salta las normas.** Se identifica como IA, respeta robots.txt y no resuelve CAPTCHA ni entra con tu cuenta.
+- **No se salta las normas.** Su lector web se identifica como IA y respeta robots.txt, y no resuelve CAPTCHA. En tu
+  navegador y con tu sesión solo trabaja en los sitios que tú actives, de una lista revisada contra sus condiciones de
+  uso, y nunca teclea tus contraseñas.
 - **No inventa.** Si no se puede resolver, lo dice. Todo informe separa lo que dicen los documentos, lo que se deduce y lo
   que es solo su opinión.
 
@@ -103,7 +105,8 @@ Licencia MIT: ver [`LICENSE`](LICENSE).
 
 Solariego (from *solar*, the ancestral house) is a Claude Code skill for Spanish genealogy (1563–1925), built around your **Gramps** tree, which it reads but never writes.
 It works in Spanish. It audits what the tree already holds, separates proof from index-only identifications, plans searches,
-queries open sources (PARES, Internet Archive, BOE) where allowed, and prepares search lists for sites that need an account,
+queries open sources (PARES, Internet Archive, BOE) where allowed, prepares search lists for sites that need an account
+(and, if you enable it, runs some of them in your own browser),
 archive visit sheets and Civil Registry requests. It reads records in Spanish, Latin and Valencian, applies the Genealogical
 Proof Standard with a blind second reading and an adversarial review, and returns proposals that you apply in Gramps
 yourself. Early validation: 96 % of fields correct in a 30-record blind reading test; a blind reconstruction of three

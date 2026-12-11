@@ -49,7 +49,8 @@ def registro_nuevo(ruta: str, git: bool, venv: bool) -> dict:
         if c != "registry":
             escritos.append(_escribir(raiz / c / ".gitkeep", ""))
     for origen, destino in (("CLAUDE.md", "CLAUDE.md"), ("README.md", "README.md"), ("gitignore.txt", ".gitignore"),
-                            ("registry/ledger.md", "registry/ledger.md")):
+                            ("registry/ledger.md", "registry/ledger.md"),
+                            ("navegador.yaml", "navegador.yaml")):
         texto = (PLANTILLA_REGISTRO / origen).read_text(encoding="utf-8")
         texto = texto.replace("{{PYTHON}}", str(python_venv)).replace("{{GR}}", str(gr))
         escritos.append(_escribir(raiz / destino, texto))

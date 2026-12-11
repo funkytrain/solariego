@@ -28,7 +28,9 @@ es presencial o con cuenta) y **organizar** lo que falta en tandas asistidas y h
    un alias (`alias_carpetas`, `intake.md` §1). `gr.py check` lo comprueba.
 3. **Acceso.** Nunca saltarse un control: nada de iniciar sesión por el usuario, CAPTCHAs, otro User-Agent,
    reintentos ante un bloqueo ni robots.txt que excluya a Claude/Anthropic. Autónomo: PARES, Internet
-   Archive, BOE, webs que lo permiten y el material del usuario. Lo demás, **asistido**.
+   Archive, BOE, webs que lo permiten y el material del usuario. Lo demás, **asistido**. En los pocos sitios cuyas
+   condiciones lo admiten y que el usuario ha activado, el agente puede hacer él la petición en el Chrome del
+   usuario, con la sesión que inicia el usuario (**modo navegador**, `modo-asistido.md` §1.1).
 4. **Evidencia.** Niveles **probado / probable / posible / descartado**. La auditoría va antes que la
    búsqueda. Padrinos y testigos solos: como mucho *probable*. Segunda lectura ciega obligatoria para lo
    *probado* y para la letra procesal. Las notas de Gramps son hipótesis o punteros; los **comentarios de IA
@@ -101,6 +103,7 @@ Según lo que toque:
 | `auditoria <árbol> <ID> --gen N --proyecto <slug>` | Lista de trabajo de la auditoría, por prioridad |
 | `entorno <árbol> <persona o familia>` | Padrinos y testigos de una familia, quién tiene rango y si eso se sale de lo normal en el árbol: dice **dónde buscar** (`testigos.md` §2) |
 | `nomenclator <lugar> [--anio N]`, `nomenclator --arbol <árbol> [--emparejar\|--asignar LUGAR ID]`, `--validar` | Parroquias, diócesis en una fecha y archivo de un lugar, cada dato con estado y fuente; emparejado de los lugares de Gramps (`arboles/<árbol>/lugares.yaml`) |
+| `navegador` | Modo navegador: veredicto de cada sitio (`assets/navegador.yaml`), los activados en `navegador.yaml` del registro y el cupo usado hoy |
 | `tanda <slug> [--cerrar ID estado nota]`, `hoja-visita [archivo]`, `solicitud-rc <slug> --persona P# --tipo … --municipio …` | Modos asistidos: tanda de búsquedas (y cerrar peticiones sin tocar el YAML), hojas de visita por archivo, borrador al Registro Civil (`modo-asistido.md`) |
 | `propuestas <árbol>`, `informe-gramps <árbol>` | Vuelta a Gramps: cambios por persona (`propuestas.md`) e informe de limpieza `.xlsx` (confianza de citas, lugares, repositorios, avisos) (`gramps.md`) |
 | `lectura-banco <árbol>`, `lectura-puntuar <árbol>` | Validación: banco de prueba de lectura ciega contra lo que el usuario pasó a Gramps (`validacion.md`) |
@@ -123,7 +126,9 @@ Detalle en `references/modo-asistido.md`. El agente escribe el YAML; las órdene
 usuario y recogen lo que escribe en **Resultado** y lo que deja en `inbox/` con el ID al principio del nombre.
 
 * **Tandas** (`assisted-requests.yaml` → `gr.py tanda`): una por ronda, ≤ ~10 peticiones, agrupadas por sitio,
-  ID `T<n>-<nn>`. Nunca peticiones sueltas.
+  ID `T<n>-<nn>`. Nunca peticiones sueltas. Las de sitios activados para el navegador (`via: navegador`) las hace
+  el agente en el Chrome del usuario, con reglas fijas: una pestaña, solo leer, parar ante cualquier barrera,
+  cupo, nada de árboles ni perfiles (`modo-asistido.md` §1.1).
 * **Hojas de visita** (`visitas.yaml` → `gr.py hoja-visita`): una por archivo en `visitas/`, con lo de todos los
   proyectos, ordenada por fondo, serie, libro y folio; ID `<slug>:V##`.
 * **Solicitudes al Registro Civil** (`gr.py solicitud-rc`): borrador en `drafts/`, ID `RC##`; solo personas

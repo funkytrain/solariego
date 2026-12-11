@@ -5,6 +5,8 @@
 # Campos de cada petición: sitio (agrupa la tabla), buscar (qué y de quién), persona (P# de evidence.yaml),
 # pregunta (Q#), variantes [lista], coleccion, lugar, anios, libro, enlace (URL preparada), estado
 # (pendiente | llegado | respondido | resuelto | sin_resultado | descartado), resultado, archivos [los pone tanda].
+# Modo navegador (modo-asistido.md §1.1): via (usuario | navegador; por defecto usuario), y en las que hace el agente,
+# hecha (fecha) y fichas (fichas abiertas, para el cupo diario). `gr.py navegador` dice qué sitios están activados.
 # Una tanda por ronda, como mucho ~10 peticiones, agrupadas por sitio. Las solicitudes (RC##) las añade
 # `gr.py solicitud-rc`.
 tandas: []

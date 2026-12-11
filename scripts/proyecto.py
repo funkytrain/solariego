@@ -25,7 +25,7 @@ INFORMACION = ("primaria", "secundaria", "indeterminada")
 EVIDENCIA = ("directa", "indirecta", "negativa")
 # Citas que son una búsqueda en un índice en línea: sus negativos necesitan `cobertura:` (search.md §6).
 INDICE = re.compile(r"índice|raíces reino|raíces rv|genae|arxparrvalencia|familysearch", re.I)
-ORIGENES = ("material_usuario", "autonomo", "asistido", "visita", "archivo")
+ORIGENES = ("material_usuario", "autonomo", "asistido", "navegador", "visita", "archivo")
 LECTURA_OK = ("coincide", "difiere_resuelta")
 ESTADOS_CONFLICTO = ("resuelto", "sin_resolver")
 # Notas de Gramps que son hipótesis, no evidencia (categorías de notas.py).

@@ -12,8 +12,9 @@ reintentos tras un bloqueo, sin nombres de personas en las consultas.
 **BLOQUEADO (cómo)** = el sitio rechazó al agente honesto y no se reintentó. "Nombres IA" = si robots.txt nombra
 ClaudeBot, Claude-User, Claude-Web o anthropic-ai.
 
-**Modo**: **auto** (el agente lo consulta), **asistido** (el usuario busca y deja el archivo en `inbox/`), **visita**
-(hoja de visita), **solicitud** (borrador en `drafts/`).
+**Modo**: **auto** (el agente lo consulta), **navegador** (lo hace el agente en el Chrome del usuario si el sitio
+está activado: `modo-asistido.md` §1.1 y §7 aquí), **asistido** (el usuario busca y deja el archivo en `inbox/`),
+**visita** (hoja de visita), **solicitud** (borrador en `drafts/`).
 
 ## 1. Tabla resumen
 
@@ -29,7 +30,7 @@ ClaudeBot, Claude-User, Claude-Web o anthropic-ai.
 | Archivo Real y General de Navarra – Archivo Abierto | Navarra | Procesos de los Tribunales Reales (> 100.000), protocolos, libros de fuegos [resumen] | Libre [resumen] | **BLOQUEADO**: respuesta 202 vacía (desafío) y robots.txt 403 "Acceso bloqueado" | asistido |
 | culturanavarra.es | Navarra | Boletines y revistas | Libre | **robots: ClaudeBot Disallow /** | asistido |
 | Archivo Diocesano de Orihuela (archivodiocesano.com) | Orihuela-Alicante | Originales de 4 parroquias de Orihuela; copias digitales del resto; app "Archivo Digital" | Información libre; app con registro | Web OK (sin nombres IA); app con login: fuera de alcance | asistido / solicitud |
-| **Raíces Reino de Valencia** (raicesreinovalencia.com, «Índices sacramentales») | Arzobispado de Valencia, obispados de Orihuela-Alicante y Segorbe-Castellón | Índices de bautismos y matrimonios «prácticamente completos», defunciones incompletas; fichas con libro, folio, fecha y nombre de pila de los padres (los matrimonios, sin padres; las defunciones de Alicante, solo libro y folio); indexado desde el libro sacramental | Registro gratuito; cupo diario por usuario (unas 30 consultas según un usuario, 2026-12; otro decía 10–15) | Web OK (robots solo cierra carpetas técnicas, 2026-12-04); consulta con usuario y clave: fuera del alcance del agente. Según un usuario, con arxparrvalencia cubre casi todos los libros sacramentales del ADO (2026-12-05) | asistido |
+| **Raíces Reino de Valencia** (raicesreinovalencia.com, «Índices sacramentales») | Arzobispado de Valencia, obispados de Orihuela-Alicante y Segorbe-Castellón | Índices de bautismos y matrimonios «prácticamente completos», defunciones incompletas; fichas con libro, folio, fecha y nombre de pila de los padres (los matrimonios, sin padres; las defunciones de Alicante, solo libro y folio); indexado desde el libro sacramental | Registro gratuito; cupo diario por usuario (unas 30 consultas según un usuario, 2026-12; otro decía 10–15) | Web OK (robots solo cierra carpetas técnicas, 2026-12-04); consulta con usuario y clave: fuera del alcance del agente. Según un usuario, con arxparrvalencia cubre casi todos los libros sacramentales del ADO (2026-12-05) | navegador (cupo: 15 fichas) / asistido |
 | Raíces Reino de Valencia, sección Registro Civil (listado público) | Comunidad Valenciana | PDFs del pre-registro civil municipal 1841–1870 (Alicante, Elche, Orihuela, Ibi, Alzira, Requena, Vila-real…) y bases indexadas públicas (Xixona, Alicante, Relleu, Santa Pola, Xàtiva…); «Censos prov. de Alicante» (174 censos y padrones de pueblos) | Libre, sin cuenta | Web OK; leído y descargado por el agente (2026-12-05) | auto |
 | Raíces Reino de Valencia, sección Protocolos (buscadores públicos, dentro de un `iframe`) | Comunidad Valenciana | Notarios por población (archivo y, a veces, signatura) y **búsqueda por palabra en la descripción del documento** (testamentos, cartas dotales…; sobre todo del Archivo Diocesano de Orihuela). Cómo: `regiones/orihuela-alicante.md` | Libre, sin cuenta | Web OK; leído por el agente (2026-12-11) | auto |
 | Índices sacramentales (arxparrvalencia.org; fichas «Archivos diocesanos de Orihuela-Alicante y València») | Orihuela-Alicante y Valencia (Jijona y Torremanzanas comprobados) | Índices hechos con el servicio de archivos parroquiales de Valencia, "acceso abierto"; desde el **libro índice** («no cotejados con las partidas»): puede discrepar de Raíces RV | Libre (declarado) | **robots: ClaudeBot, Claude-Web, anthropic-ai Disallow /**; no leído | asistido |
@@ -48,17 +49,17 @@ ClaudeBot, Claude-User, Claude-Web o anthropic-ai.
 | AHD Jaén | Jaén | Libros sacramentales y expedientes matrimoniales | Horario de tarde en invierno; cerrado en agosto | robots bloquea /wp-admin/, /clero/ | visita |
 | AHP León / Ciudad Real / Jaén | 3 provincias | Protocolos (Ciudad Real desde 1559), Catastro (León) | Presencial | Webs regionales sin nombres IA; catálogo de Ciudad Real no localizado (2026-12-04). León y Jaén: filas siguientes | visita |
 | **SIEGA** (siega.jcyl.es/opac) | Castilla y León | Catálogo del Archivo General y de los 9 AHP (León incluido), filtro "con objetos digitalizados" | Libre | Página OK (2026-12-05); búsquedas por formulario POST sin probar | auto (catálogo) / visita |
-| **@rchivAWeb** (ws096.juntadeandalucia.es/archivaWeb) | Andalucía | Catálogo de los archivos de la Junta (AHP y Archivo General de Andalucía), 2,4 millones de documentos, parte con imagen | Libre; servicios con Cl@ve | Portada OK (2026-12-05); la lista de archivos se carga con JavaScript (AHP Jaén: secundario) | auto (catálogo) / asistido |
+| **@rchivAWeb** (ws096.juntadeandalucia.es/archivaWeb) | Andalucía | Catálogo de los archivos de la Junta (AHP y Archivo General de Andalucía), 2,4 millones de documentos, parte con imagen | Libre; servicios con Cl@ve | Portada OK (2026-12-05); la lista de archivos se carga con JavaScript (AHP Jaén: secundario) | auto (catálogo) / navegador (lista de archivos) / asistido |
 | Chancillería de Granada | Sur del Tajo | Catálogos en línea de hidalguías y pleitos, índice de recibimientos (según su FAQ); PDF *Hidalgos y ejecutorias* | Libre | URL del buscador y robots sin comprobar | por comprobar |
 | Archivo General Militar de Segovia | España | Expedientes personales XVII–XX | Por solicitud | Sin índice nominal en línea | solicitud |
-| Biblioteca Virtual de Defensa | España | Escalafones, anuarios, mapas | Libre | No se lee sin JavaScript; sin robots real | asistido |
+| Biblioteca Virtual de Defensa | España | Escalafones, anuarios, mapas | Libre | No se lee sin JavaScript; sin robots real | asistido (navegador pendiente: §7) |
 | Hispana; BVPB | España | Agregador; libros digitalizados | Libre | **robots: ClaudeBot, Claude-Web, anthropic-ai Disallow /** | asistido |
 | Biblioteca Digital Hispánica (BNE) | España | Fondos digitalizados | Libre | **BLOQUEADO**: 403 "Verificación de seguridad" y robots `*` Disallow / | asistido |
 | Biblioteca Digital de Castilla y León | León | Libros y prensa | Libre | robots excluye a ClaudeBot | asistido |
 | Biblioteca Virtual de Asturias | Asturias | Impresos (p. ej. el cuadro de parroquias de Oviedo de 1892) | Libre | PDF leído el 2026-12-04 | auto (comprobar robots al usarla) |
 | INE, Censo de Floridablanca 1787 | España | 7 tomos en PDF (recuentos, no nominal) | Libre | ine.es no accesible (error de cadena TLS) | asistido |
-| FamilySearch | España | Ver §3 | Cuenta gratuita | Sin nombres IA; robots bloquea resultados de catálogo, `/ark:/61903/1:` y `/2:`, árbol y búsqueda; **condiciones de uso: asistido** | asistido |
-| MyHeritage, Ancestry, Geneanet | — | Índices (Navarra en MyHeritage) | De pago | — | asistido (si el usuario tiene cuenta) |
+| FamilySearch | España | Ver §3 | Cuenta gratuita | Sin nombres IA; robots bloquea resultados de catálogo, `/ark:/61903/1:` y `/2:`, árbol y búsqueda; **condiciones de uso: asistido** | asistido (navegador **no**: §7) |
+| MyHeritage, Ancestry, Geneanet | — | Índices (Navarra en MyHeritage) | De pago | — | asistido (si el usuario tiene cuenta; navegador **no** en MyHeritage y Ancestry, pendiente en Geneanet: §7) |
 
 ## 2. Lo regional, en los módulos
 
@@ -122,11 +123,11 @@ fuente.
 | Archivo Capitular de Mallorca (blog.catedraldemallorca.org) | Catedral de Palma | Índices en PDF de bautismos, matrimonios y defunciones, 1533–1913; los libros, en sala | Página y PDF OK | auto |
 | Dispensas matrimoniales del Arxiu Diocesà de Barcelona (archive.org, `indices-1480-1900`) | Diócesis de Barcelona | Índices de expedientes 1480–1900 en imagen | Internet Archive OK | auto. **Subida por un particular**: copia derivada, cita el índice del archivo |
 | Archivo Capitular de la Catedral de Barcelona (archive.org, `creator:"Catedral de Barcelona"`) | Barcelona | 928 documentos, entre ellos *Llibres d'Esposalles* (impuesto de matrimonios) y libros de la Obra | Internet Archive OK | auto |
-| Arxiu Diocesà de Girona (arxiuadg.org) | Diócesis de Girona | "Les consultes de llibres sagramentals parroquials es fan únicament online" | Portada OK; consulta sin comprobar (probablemente con cuenta) | asistido |
-| ADDO, Archivo Diocesano de Palencia (archivodiocesanopalencia.es/archivo-sacramental-digital/) | Diócesis de Palencia | Libros sacramentales de más de 100 años digitalizados; servicio de genealogías | Página OK; condiciones sin comprobar | asistido |
+| Arxiu Diocesà de Girona (arxiuadg.org) | Diócesis de Girona | "Les consultes de llibres sagramentals parroquials es fan únicament online" | Portada OK; consulta sin comprobar (probablemente con cuenta) | navegador / asistido |
+| ADDO, Archivo Diocesano de Palencia (archivodiocesanopalencia.es/archivo-sacramental-digital/) | Diócesis de Palencia | Libros sacramentales de más de 100 años digitalizados; servicio de genealogías | Página OK; condiciones sin comprobar | asistido (navegador pendiente: §7) |
 | Archivo Diocesano de Barbastro-Monzón (archivodiocesisbarbastromonzon.org) | Huesca oriental | Dispensas y expedientes matrimoniales, libros parroquiales, inventario de parroquias, cumplimientos pascuales | Página OK | auto (por comprobar) |
-| AHAT, Arxiu en Línia (arxiuenlinia.ahat.cat) | Archidiócesis de Tarragona | Fondos documentales | Pide iniciar sesión | asistido |
-| Archivo Diocesano de Madrid (OPAC en http://88.2.213.16/portalArchivo/…) | Archidiócesis de Madrid | Búsqueda de sacramentales [GeneaHub] | Aplicación JavaScript (Odilo) en una IP sin dominio, por HTTP: no se lee | asistido |
+| AHAT, Arxiu en Línia (arxiuenlinia.ahat.cat) | Archidiócesis de Tarragona | Fondos documentales | Pide iniciar sesión | navegador / asistido |
+| Archivo Diocesano de Madrid (OPAC en http://88.2.213.16/portalArchivo/…) | Archidiócesis de Madrid | Búsqueda de sacramentales [GeneaHub] | Aplicación JavaScript (Odilo) en una IP sin dominio, por HTTP: no se lee | asistido (navegador pendiente: §7) |
 | Archivo General Diocesano de Valladolid (archivogeneraldiocesano-va.com) | Archidiócesis de Valladolid | Buscador de bautismos, matrimonios y defunciones [GeneaHub] | **Error 500** (2026-12-05) | — |
 
 **Archivos regionales y municipales**
@@ -138,7 +139,7 @@ fuente.
 | Galiciana, Arquivo Dixital (arquivo.galiciana.gal) | Galicia | Arquivo do Reino de Galicia y otros; búsqueda por lugares, productores y materias | Página OK | auto (catálogo) |
 | Archivo Provincial de Badajoz, Archivo Digital (dip-badajoz.es) | Badajoz | Protocolos, catastros (Ensenada 1761) y actas municipales | Página OK (codificación rota en partes) | auto |
 | Portal de Archivos Municipales de Córdoba (portaldearchivos.dipucordoba.es) | 43 municipios cordobeses | Padrones, actas, ordenanzas | Página OK | auto |
-| eSPERIA (gobiernodecanarias.org) | Canarias | AHP de Las Palmas y Santa Cruz de Tenerife, más de 5 millones de imágenes [GeneaHub] | Aplicación JavaScript: no se lee | asistido |
+| eSPERIA (gobiernodecanarias.org) | Canarias | AHP de Las Palmas y Santa Cruz de Tenerife, más de 5 millones de imágenes [GeneaHub] | Aplicación JavaScript: no se lee | asistido (navegador pendiente: §7) |
 | Archivo Municipal de Oviedo (oviedo.es/archivo-municipal/documentos-digitalizados) | Concejo de Oviedo | Padrones de vecindad 1536–1833, hidalguías, Registro Civil 1841–1869 [GeneaHub] | Página OK | auto |
 | Arquivo Municipal de Lugo | Lugo | Libros de actas 1541–1960 | Página OK | auto (poco nominal) |
 | Archivo de la Catedral de Burgos (Fundación Círculo) | Burgos | Catálogo de 275.000 documentos [GeneaHub] | **403** al agente | asistido |
@@ -154,3 +155,27 @@ regla que coincide y no entiende `*` ni `$`. Ahora sigue el RFC 9309 (gana la re
 Allow; comodines). Efectos comprobados con la caché de robots: se abren la portada y la ayuda de genae.org (y la
 portada de indexacionmurcia.es), y pasan a respetarse `Disallow: /*docroot/` de PARES, `/*?` de araba.eus y
 `/*.pdf$` de gobiernodecanarias.org, que antes no bloqueaban nada.
+
+## 7. Condiciones de uso para el modo navegador (leídas el 2026-12-11)
+
+Qué dicen las condiciones de uso y robots.txt de los sitios con cuenta o que solo funcionan con JavaScript. El modo
+navegador (`modo-asistido.md` §1.1) consiste en que el agente maneje el Chrome del usuario con su sesión. El
+veredicto de cada sitio está en `assets/navegador.yaml`, y `gr.py tanda` lo hace cumplir. Leído con el lector web,
+sin iniciar sesión; si algo se leyó de segunda mano, se dice.
+
+| Sitio | Qué dicen | Veredicto |
+|---|---|---|
+| FamilySearch (condiciones del 2023-09-01, «Code of Conduct») | No usar «any software, technology, or device to perform a bulk download, to scrape content» ni para «otherwise harvest any information» sin permiso escrito; no rodear los controles de uso. La sanción puede ser perder el uso del sitio. No nombra la IA | **no** |
+| MyHeritage (condiciones del 2026-04-19, versión para Israel; la global no se pudo leer) | Prohíbe los «AI agents, bots, automated systems» para acceder al servicio y «facilitate access to your MyHeritage account by any AI Tool»; licencia para uso «personal, non-commercial, and human» | **no** |
+| Ancestry (2026-05-12, **de segunda mano**: la web da 403) | Prohíbe el acceso «manual, automated, or programmatic» que «exceeds the intended standard human use»; la versión de 2025 nombraba la IA | **no** |
+| Geneanet | Condiciones no legibles (403); su §4.2.3 («utilisation des comptes») trata de robots | **pendiente**: que lo lea el usuario |
+| Raíces Reino de Valencia | Sin aviso legal ni condiciones en la parte pública (solo «Todos los derechos reservados»). robots.txt solo cierra carpetas técnicas de Joomla. Lo de después del inicio de sesión no se ha leído | **si**; mirar lo que haya tras el inicio de sesión la primera vez |
+| Arxiu Diocesà de Girona | Normativa, aviso legal y preguntas frecuentes: nada sobre robots ni IA. Consulta en línea y gratuita de lo de más de 100 años; uso no comercial citando la fuente. robots.txt permite todo. Página de registro sin leer | **si** |
+| AHAT, Arxiu en Línia | Pide identificarse. El aviso legal limita a uso personal o educativo y sin cesión a terceros; nada sobre automatización. robots.txt permite todo | **si** |
+| ADDO Palencia | Protección antibots (Imunify, «Content is protected»); aviso legal no legible (429) | **pendiente**: leer el aviso desde el navegador; ante un desafío, parar |
+| @rchivAWeb (lista de archivos y catálogo) | Sin cuenta para el catálogo. Sus condiciones generales de uso (página de registro) permiten ver, imprimir, copiar o guardar «para fines personales y privados», piden citar la procedencia y respetar la interfaz de consulta; nada sobre automatización ni IA. Los servicios con certificado o Cl@ve, nunca | **si** |
+| Biblioteca Virtual de Defensa | En mantenimiento; solo se leyó el aviso genérico del Ministerio de Defensa (reutilización libre citando la fuente), que no la nombra | **pendiente**: falta su aviso propio |
+| eSPERIA | No se llegó a la web; solo el aviso genérico del Gobierno de Canarias, que no la nombra | **pendiente**: falta su aviso propio |
+| OPAC del Archivo Diocesano de Madrid | Ni la web de la archidiócesis (solo JavaScript) ni el catálogo (conexión rechazada) se pudieron leer | **pendiente** |
+| arxparrvalencia, Genae, Hispana, BVPB, Archivo Municipal de Murcia, culturanavarra, BDCyL | robots.txt excluye a Claude o solo admite a buscadores (§1) | **no** |
+| AGRM, BNE, Archivo Abierto de Navarra | CAPTCHA, verificación de seguridad o desafío antibots (§1) | **no** |

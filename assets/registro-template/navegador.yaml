@@ -1,0 +1,5 @@
+# Modo navegador: sitios en los que el agente puede hacer él mismo las peticiones de una tanda, en el Chrome del
+# usuario (Claude in Chrome, `/chrome` o `@browser`), con la sesión que el usuario deja iniciada.
+# Solo se pueden activar sitios con veredicto `si` en el catálogo de la skill (assets/navegador.yaml);
+# `gr.py navegador` lista el catálogo y lo activado. Lo decide el usuario. Sin personas: va a git.
+activos: []

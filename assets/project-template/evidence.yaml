@@ -49,7 +49,7 @@ fuentes:
   # S1:
   #   cita: "Parroquia de X, X, Libro de Bautismos 4 (1720–1745), fol. 33v, partida de Juan Ficticio, 3 de mayo de 1730; ..."
   #   tipo: original                # original | derivada | de_autor
-  #   origen: material_usuario      # material_usuario | autonomo | asistido | visita | archivo (copia remitida)
+  #   origen: material_usuario      # material_usuario | autonomo | asistido | navegador | visita | archivo (copia remitida)
   #   documento_usuario: "CARPETA/BAUTISMO JUAN FICTICIO INVENTADO 1730.jpg"   # ruta relativa en la carpeta de documentos
   #   archivo: sources/S1-bautismo-1730.jpg     # recorte legible guardado en el proyecto
   #   transcripcion: sources/S1.md
