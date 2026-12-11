@@ -1,0 +1,48 @@
+# Nomenclátor: Región de Murcia. Esquema y estados en _fuentes.yaml.
+# Toda la provincia es del obispado de Cartagena (sede en Murcia) en el periodo de la skill (secundario: encuesta y
+# FamilySearch «Spain, Diocese of Cartagena, Catholic Church Records, 1503-1969»). Antes de 1564 Cartagena incluía
+# también la Gobernación de Orihuela, y antes de 1949 parte de Albacete.
+# Pedanías de Murcia: muchas parroquias rurales fueron ayudas de parroquia de las de la ciudad hasta fechas
+# variables; comprueba en cada caso en qué libro se asentaba la partida (sin verificar por pedanía).
+# Custodia: ADCM (microfilmes de FamilySearch, asistido) o la parroquia. Catastro de Ensenada: sí (Castilla).
+
+region: murcia
+lugares:
+  - {id: murcia, nombre: Murcia, provincia: Murcia,
+     diocesis: [{diocesis: Cartagena, estado: secundario, fuente: ENCUESTA, nota: "sede en Murcia"}], archivo: [ADCM, PARROQUIA],
+     nota: "Varias parroquias en la ciudad (Santa María/catedral, San Bartolomé, Santa Eulalia, San Juan Bautista, San Pedro, San Nicolás, San Lorenzo, San Miguel, San Antolín, Santa Catalina, San Andrés…: sin verificar la lista por época)."}
+  - {id: beniajan, nombre: Beniaján, variantes: [Beniajan], provincia: Murcia, tipo: pedanía de Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: alquerias, nombre: Alquerías, variantes: [Alquerias], provincia: Murcia, tipo: pedanía de Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: el-palmar, nombre: El Palmar, variantes: [Lugar de Don Juan], provincia: Murcia, tipo: pedanía de Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: algezares, nombre: Algezares, provincia: Murcia, tipo: pedanía de Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: la-raya, nombre: La Raya, provincia: Murcia, tipo: pedanía de Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: corvera, nombre: Corvera, provincia: Murcia, tipo: pedanía de Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: la-alberca, nombre: La Alberca, variantes: [La Alberca de las Torres], provincia: Murcia, tipo: pedanía de Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: aljucer, nombre: Aljucer, provincia: Murcia, tipo: pedanía de Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: espinardo, nombre: Espinardo, provincia: Murcia, tipo: pedanía de Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: alcantarilla, nombre: Alcantarilla, provincia: Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: jumilla, nombre: Jumilla, provincia: Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: totana, nombre: Totana, provincia: Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: fortuna, nombre: Fortuna, provincia: Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: moratalla, nombre: Moratalla, provincia: Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA]}
+  - {id: torre-pacheco, nombre: Torre-Pacheco, variantes: [Torre Pacheco], provincia: Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido}], archivo: [ADCM, PARROQUIA],
+     nota: "Municipio formado en el XIX con partes de Murcia y Cartagena (sin verificar): las partidas antiguas pueden estar en parroquias de esos términos."}
+  - {id: cartagena, nombre: Cartagena, provincia: Murcia,
+     diocesis: [{diocesis: Cartagena, estado: inferido, nota: "la sede se trasladó a Murcia en la Edad Media; el título sigue siendo Cartagena"}],
+     archivo: [ADCM, PARROQUIA],
+     nota: "Ciudad naval: matrícula de mar y archivos de Marina (Archivo Naval de Cartagena) además de las parroquias."}

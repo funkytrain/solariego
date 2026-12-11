@@ -1,0 +1,101 @@
+# Registro de evidencias de {{TITLE}} (árbol {{ARBOL}}).
+# IDs: Q# preguntas, P# personas, S# fuentes, C# afirmaciones (lo que dice una fuente), R# relaciones.
+# Ejecuta `gr.py check {{SLUG}}` tras cada cambio. Vocabulario en references/citations.md; niveles en
+# references/analysis.md. Fechas en sintaxis GEDCOM cuando se pueda: "12 APR 1765", "ABT 1740",
+# "BEF 1750", "BET 1739 AND 1741".
+#
+# Reglas que aplica `check` (errores):
+#   - 'probado' o 'probable' necesita al menos una afirmación de una fuente guardada en el proyecto (imagen o
+#     transcripción) que no sea de autor ni una nota-hipótesis de Gramps (índice, duda, árbol ajeno,
+#     tradición oral, razonamiento), y ningún conflicto `estado: sin_resolver` entre sus afirmaciones (salvo que
+#     su `afecta:` la excluya);
+#   - ninguna relación puede tener más nivel que las de su `depende_de:`;
+#   - 'probado' exige segunda lectura ciega coincidente (o resuelta) de toda fuente transcrita que use, y no
+#     puede apoyarse solo en padrinos o testigos (afirmaciones con `testigos: true`);
+#   - letra procesal sin segunda lectura ciega no sostiene 'probable';
+#   - un comentario de IA (categoria_nota: ia) nunca es evidencia;
+#   - una persona privada en Gramps, o nacida hace menos de 100 años sin prueba de defunción, es un error.
+
+preguntas:
+  # Q1: {texto: "¿Quiénes eran los padres de Juan Ficticio (bautizado en X hacia 1730, I0123)?", estado: abierta}  # abierta|respondida|abandonada
+
+personas:
+  # P1:
+  #   nombre: Juan
+  #   apellidos: Ficticio Inventado
+  #   sexo: M                       # M|F|U
+  #   gramps: I0123                 # ID en Gramps; si la persona no está en Gramps: nuevo: true
+  #   bautismo: {fecha: "3 MAY 1730", lugar: "Parroquia de X, X", afirmaciones: [C1], nivel: probable}
+  #   defuncion: {fecha: "1790", lugar: "X", afirmaciones: [C5]}
+  #   # también: nacimiento, matrimonio, entierro. `nivel` en un hecho lo vuelca `gr.py afirmar`.
+  #   prueba_defuncion: C5          # afirmación que muestra que murió (si Gramps no lo deja claro)
+  #   notas: ""
+
+relaciones:
+  # R1:
+  #   tipo: filiacion               # filiacion | pareja
+  #   progenitor: P2
+  #   hijo: P1
+  #   nivel: posible                # probado | probable | posible | descartado
+  #   afirmaciones: [C1, C3]
+  #   pregunta: Q1
+  #   auditoria: 5                  # nº del item de analysis/auditoria-lista.md, si sale de la auditoría
+  #   depende_de: [R3]              # relaciones en las que se apoya (p. ej. la identificación de un progenitor):
+  #                                 # `check` no deja que tenga más nivel que la más débil
+  #   revisado: ""                  # fase 6: fecha + veredicto de la revisión adversarial
+  # R2: {tipo: pareja, pareja: [P2, P3], nivel: probable, afirmaciones: [C2]}
+
+fuentes:
+  # S1:
+  #   cita: "Parroquia de X, X, Libro de Bautismos 4 (1720–1745), fol. 33v, partida de Juan Ficticio, 3 de mayo de 1730; ..."
+  #   tipo: original                # original | derivada | de_autor
+  #   origen: material_usuario      # material_usuario | autonomo | asistido | visita | archivo (copia remitida)
+  #   documento_usuario: "CARPETA/BAUTISMO JUAN FICTICIO INVENTADO 1730.jpg"   # ruta relativa en la carpeta de documentos
+  #   archivo: sources/S1-bautismo-1730.jpg     # recorte legible guardado en el proyecto
+  #   transcripcion: sources/S1.md
+  #   letra: procesal               # gotica|precortesana|cortesana|procesal|humanistica|bastarda|redondilla|moderna|impresa
+  #   lectura_ciega: {fecha: 2026-12-05, lector: subagente, resultado: coincide, notas: ""}  # coincide|difiere_resuelta|difiere
+  #   gramps_cita: C0456            # cita de Gramps a la que corresponde, si la hay
+  #   gramps_nota: N0789            # si la fuente ES una nota de Gramps (extracto, índice, razonamiento...)
+  #   categoria_nota: extracto      # categoría de esa nota (gr.py notas): ia nunca es evidencia
+  #   url: "https://..."
+  #   consultado: 2026-12-05
+
+afirmaciones:
+  # C1:
+  #   fuente: S1
+  #   texto: "Juan, hijo de Pedro Ficticio y de María Inventada, cónyuges, vecinos de X; abuelos paternos ...; padrinos ..."
+  #   informacion: primaria         # primaria | secundaria | indeterminada  (¿lo sabía de primera mano quien informó?)
+  #   evidencia: directa            # directa | indirecta | negativa  (respecto a la pregunta)
+  #   preguntas: [Q1]
+  #   testigos: false               # true si solo apoya la relación por padrinos/testigos (compadrazgo, testigos.md)
+
+conflictos:
+  # - id: K1
+  #   estado: sin_resolver          # resuelto | sin_resolver (obligatorio: «atenuado» u otro texto no cuenta como resuelto)
+  #   afirmaciones: [C3, C4]
+  #   sobre: "año de bautismo de P1"
+  #   resolucion: ""                # por qué se resuelve, o qué lo resolvería
+  #   afecta: [R1]                  # opcional: relaciones a las que bloquea; por defecto, todas las que usan
+  #                                 # estas afirmaciones. `afecta: []` exige explicar en `resolucion` por qué no toca a ninguna
+
+pistas:
+  # Lo que llama la atención y habría que explicar (auditoria.md §6; `gr.py entorno <árbol> <familia>`).
+  # L1:
+  #   que: "Padrinos de rango en 6 de 8 actos"
+  #   tipo: rango                   # rango | parroquia | hueco | otro
+  #   familia: F0000                # ID de Gramps; obligatorio si tipo: rango
+  #   estado: pendiente             # pendiente | explicada | investigada | aparcada
+  #   nota: ""                      # en qué quedó y por qué (obligatoria si no está pendiente)
+
+cambios_gramps:
+  # Cambios concretos para Gramps que no salen solos de las relaciones y hechos (fecha mal pasada, folio de una
+  # cita, cita enlazada a quien no es, nombre mal escrito…). `gr.py propuestas <árbol>` los junta con lo que sale
+  # de afirmaciones.yaml. El usuario decide y aplica; nunca se toca Gramps.
+  # G1:
+  #   persona: P1                   # o gramps: I0123 / F0045 / E0678 / C0456 (lo que haya que tocar)
+  #   campo: "bautismo: fecha"      # qué cambiar, como lo verá el usuario en Gramps
+  #   ahora: "1731"
+  #   propuesto: "3 MAY 1730"
+  #   afirmaciones: [C1]            # evidencia
+  #   motivo: "La partida (S1) dice 3 de mayo de 1730; el año 1731 de Gramps parece un error al pasarla."

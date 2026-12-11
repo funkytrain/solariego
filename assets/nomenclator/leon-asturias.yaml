@@ -1,0 +1,163 @@
+# Nomenclátor: León (Laciana, Babia, Omaña, Sil) y Asturias. Esquema y estados en _fuentes.yaml.
+# Regla (OV-WIKI, verificado): hasta 1954 eran del obispado de Oviedo, en León, los arciprestazgos de Laciana,
+# Babia Alta, Babia Baja, Luna, Tercia, Gordón, Omaña, Riello, Carbajales, Alba, Ordás, Armellada, Toral y Valencia
+# de Don Juan; en 1954, 165 parroquias pasaron a León. El cuadro de 1892 (O1892) da las parroquias de cada
+# arciprestazgo con su advocación.
+# Consecuencia: para Laciana/Babia, los libros parroquiales están en la parroquia o en el AHD de León (inferido),
+# pero la documentación de curia anterior a 1954 (expedientes matrimoniales, dispensas, visitas) está en Oviedo.
+# Hidalguías y pleitos: Chancillería de Valladolid. Catastro de Ensenada: sí (provincia de León).
+
+region: leon-asturias
+lugares:
+  - id: robles-de-laciana
+    nombre: Robles de Laciana
+    variantes: [Robles]
+    provincia: León
+    parroquias: [{nombre: San Julián, estado: verificado, fuente: O1892}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "arciprestazgo de Laceana, p. 27"}
+      - {diocesis: León, desde: 1954, estado: verificado, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+  - id: rioscuro
+    nombre: Rioscuro
+    provincia: León
+    parroquias: [{nombre: Santa María, estado: verificado, fuente: O1892}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "arciprestazgo de Laceana, p. 27"}
+      - {diocesis: León, desde: 1954, estado: verificado, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+  - id: llamas-de-laciana
+    nombre: Llamas de Laciana
+    variantes: [Llamas]
+    provincia: León
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: inferido, fuente: OV-WIKI, nota: "valle de Laciana; no aparece como parroquia propia en O1892 (¿filial?): comprobar a qué parroquia pertenecía"}
+      - {diocesis: León, desde: 1954, estado: inferido, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+  - id: villager-de-laciana
+    nombre: Villager de Laciana
+    variantes: [Villager]
+    provincia: León
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: inferido, fuente: OV-WIKI, nota: "valle de Laciana; no aparece como parroquia propia en O1892: comprobar"}
+      - {diocesis: León, desde: 1954, estado: inferido, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+  - id: san-miguel-de-laciana
+    nombre: San Miguel de Laciana
+    variantes: [Laciana, Laceana, Villablino]
+    provincia: León
+    parroquias: [{nombre: San Miguel, estado: verificado, fuente: O1892, nota: "«Laceana, S. Miguel» en O1892; hoy parroquia de San Miguel de Laciana (Villablino)"}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "arciprestazgo de Laceana, p. 26"}
+      - {diocesis: León, desde: 1954, estado: verificado, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+  - id: sosas-de-laciana
+    nombre: Sosas de Laciana
+    variantes: [Sosas]
+    provincia: León
+    parroquias: [{nombre: San Andrés, estado: verificado, fuente: O1892}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "arciprestazgo de Laceana, p. 27"}
+      - {diocesis: León, desde: 1954, estado: verificado, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+    nota: "No confundir con Sosas del Cumbral (arciprestazgo de Omaña, San Pedro)."
+  - id: villaseca-de-laciana
+    nombre: Villaseca de Laciana
+    variantes: [Villaseca]
+    provincia: León
+    parroquias: [{nombre: San Pedro, estado: verificado, fuente: O1892}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "arciprestazgo de Laceana, p. 27"}
+      - {diocesis: León, desde: 1954, estado: verificado, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+  - id: rabanal-de-abajo
+    nombre: Rabanal de Abajo
+    provincia: León
+    parroquias: [{nombre: Santo Adriano, estado: verificado, fuente: O1892, nota: "«Rabanal, Sto. Adriano» en Laceana"}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "arciprestazgo de Laceana, p. 27"}
+      - {diocesis: León, desde: 1954, estado: verificado, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+    nota: "El lugar de Gramps «Rabanal» sin coordenadas puede ser este u otro (hay un Rabanal, San Salvador, en Babia Alta/Luna en O1892, p. 9): comprobar."
+  - id: palacios-del-sil
+    nombre: Palacios del Sil
+    provincia: León
+    parroquias: [{nombre: Santa Leocadia, estado: verificado, fuente: O1892}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "«Palacios del Sil y fil. Matalavilla», arciprestazgo de Laceana, p. 27"}
+      - {diocesis: León, desde: 1954, estado: inferido, fuente: OV-WIKI, nota: "hoy en el arciprestazgo leonés de Babia-Laciana (secundario)"}
+    archivo: [PARROQUIA, AHDL, AHDO]
+    nota: "Resuelto el 2026-12-04: era de Oviedo, no de Astorga (Astorga tenía Páramo del Sil y Anllares, AST-GUIA)."
+  - id: matalavilla
+    nombre: Matalavilla
+    provincia: León
+    parroquias: [{nombre: San Andrés, estado: verificado, fuente: O1892, nota: "filial de Palacios del Sil"}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "filial de Palacios del Sil, arciprestazgo de Laceana, p. 27"}
+      - {diocesis: León, desde: 1954, estado: inferido, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+    nota: "Siendo filial, sus partidas pueden estar en los libros de Palacios del Sil."
+  - id: salientes
+    nombre: Salientes
+    provincia: León
+    parroquias: [{nombre: San Martín, estado: verificado, fuente: O1892}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "arciprestazgo de Omaña, p. 38"}
+      - {diocesis: León, desde: 1954, estado: inferido, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+  - id: vegarienza
+    nombre: Vegarienza
+    variantes: [Vega de Arienza]
+    provincia: León
+    parroquias: [{nombre: San Salvador, estado: verificado, fuente: O1892}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "«Vega de Arienza», arciprestazgo de Omaña, p. 38"}
+      - {diocesis: León, desde: 1954, estado: inferido, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+  - id: la-cueta
+    nombre: La Cueta
+    variantes: [Cueta]
+    provincia: León
+    parroquias: [{nombre: San Mateo (con su filial Cacabillo), estado: verificado, fuente: O1892}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "arciprestazgo de Babia Alta, p. 8"}
+      - {diocesis: León, desde: 1954, estado: inferido, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+  - id: la-robla
+    nombre: La Robla
+    variantes: [Robla]
+    provincia: León
+    parroquias: [{nombre: San Roque, estado: verificado, fuente: O1892}]
+    diocesis:
+      - {diocesis: Oviedo, hasta: 1954, estado: verificado, fuente: O1892, ref: "p. 4 (arciprestazgo no legible en el OCR; probablemente Alba o Gordón)"}
+      - {diocesis: León, desde: 1954, estado: inferido, fuente: OV-WIKI}
+    archivo: [PARROQUIA, AHDL, AHDO]
+  - {id: leon, nombre: León, provincia: León,
+     diocesis: [{diocesis: León, estado: inferido, nota: "sede"}], archivo: [AHDL, PARROQUIA],
+     nota: "Varias parroquias en la ciudad: identificar la de cada partida."}
+  - {id: mansilla-de-las-mulas, nombre: Mansilla de las Mulas, provincia: León,
+     diocesis: [{diocesis: León, estado: sin_verificar, nota: "no aparece en O1892"}], archivo: [AHDL, PARROQUIA]}
+  - {id: valderas, nombre: Valderas, provincia: León,
+     diocesis: [{diocesis: León, estado: sin_verificar, nota: "no aparece en O1892; comprobar si era León u Oviedo (arciprestazgo de Valencia de Don Juan)"}], archivo: [AHDL, PARROQUIA]}
+  - {id: villace, nombre: Villacé, variantes: [Villace], provincia: León,
+     diocesis: [{diocesis: León, estado: sin_verificar, nota: "no aparece en O1892"}], archivo: [AHDL, PARROQUIA]}
+  - {id: las-salas, nombre: Las Salas, provincia: León,
+     diocesis: [{diocesis: León, estado: sin_verificar}], archivo: [AHDL, PARROQUIA],
+     nota: "Comprobar por las coordenadas de Gramps (zona de Crémenes/Valdeburón) y no confundir con Salas (Asturias)."}
+  - {id: ponferrada, nombre: Ponferrada, provincia: León,
+     diocesis: [{diocesis: Astorga, estado: inferido, nota: "El Bierzo"}], archivo: [ADA, PARROQUIA]}
+  - {id: toreno, nombre: Toreno, variantes: [Toreno del Sil], provincia: León,
+     diocesis: [{diocesis: Astorga, estado: inferido, nota: "El Bierzo; no aparece en O1892"}], archivo: [ADA, PARROQUIA]}
+  - {id: paramo-del-sil, nombre: Páramo del Sil, variantes: [Paramo del Sil], provincia: León,
+     diocesis: [{diocesis: Astorga, estado: secundario, fuente: AST-GUIA}], archivo: [ADA, PARROQUIA]}
+  - {id: tombrio-de-abajo, nombre: Tombrio de Abajo, provincia: León,
+     diocesis: [{diocesis: Astorga, estado: inferido, nota: "El Bierzo; no aparece en O1892"}], archivo: [ADA, PARROQUIA]}
+  - {id: gijon, nombre: Gijón, variantes: [Xixón, Gijon], provincia: Asturias,
+     diocesis: [{diocesis: Oviedo, estado: verificado, fuente: O1892, ref: "arciprestazgo de Gijón, p. 21"}], archivo: [AHDO, PARROQUIA],
+     nota: "Varias parroquias en el concejo: identificar la de cada partida."}
+  - {id: mieres, nombre: Mieres, provincia: Asturias,
+     parroquias: [{nombre: San Juan Bautista (Mieres, la villa), estado: verificado, fuente: O1892}],
+     diocesis: [{diocesis: Oviedo, estado: verificado, fuente: O1892, ref: "arciprestazgo de Mieres, p. 33–34"}], archivo: [AHDO, PARROQUIA]}
+  - {id: bustiello, nombre: Bustiello, provincia: Asturias,
+     diocesis: [{diocesis: Oviedo, estado: inferido, nota: "concejo de Mieres según las coordenadas de Gramps; el «Bustiello, S. Esteban» de O1892 es otro (Navelgas)"}],
+     archivo: [AHDO, PARROQUIA]}

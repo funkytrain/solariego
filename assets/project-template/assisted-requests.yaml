@@ -1,0 +1,11 @@
+# Peticiones asistidas del proyecto (fuente de verdad). Lo escribe el agente; `gr.py tanda <slug>` lo valida,
+# asigna IDs que falten (T<n>-<nn>), lee los resultados que el usuario escriba en assisted-requests.md, empareja
+# los archivos de inbox/ por el ID con que empieza su nombre y regenera assisted-requests.md.
+#
+# Campos de cada petición: sitio (agrupa la tabla), buscar (qué y de quién), persona (P# de evidence.yaml),
+# pregunta (Q#), variantes [lista], coleccion, lugar, anios, libro, enlace (URL preparada), estado
+# (pendiente | llegado | respondido | resuelto | sin_resultado | descartado), resultado, archivos [los pone tanda].
+# Una tanda por ronda, como mucho ~10 peticiones, agrupadas por sitio. Las solicitudes (RC##) las añade
+# `gr.py solicitud-rc`.
+tandas: []
+solicitudes: []

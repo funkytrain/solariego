@@ -1,0 +1,42 @@
+# Nomenclátor: Ciudad Real (Campo de Calatrava) y Jaén. Esquema y estados en _fuentes.yaml.
+#
+# Ciudad Real: tierras de la Orden de Calatrava. Hasta 1875 la jurisdicción eclesiástica de los territorios de las
+# órdenes se ejercía a través de ellas (con pleitos de jurisdicción con el arzobispo de Toledo: sin verificar el
+# régimen exacto por lugar y época). 18-11-1875: Priorato de las Órdenes Militares (sede Ciudad Real); diócesis de
+# Ciudad Real en 1980 (PRIORATO, secundario). Libros hoy en el AHDCR (secundario). Hidalguías: Chancillería de
+# Granada (al sur del Tajo). Pruebas de caballeros de Calatrava: AHN Órdenes Militares (PARES).
+#
+# Jaén: obispado de Jaén (unido al de Baeza desde la Edad Media). Libros en el AHDJ o en la parroquia. Hidalguías:
+# Granada.
+
+region: ciudad-real-jaen
+lugares:
+  - id: daimiel
+    nombre: Daimiel
+    provincia: Ciudad Real
+    diocesis:
+      - {diocesis: "Orden de Calatrava (territorio de órdenes)", hasta: 1875, estado: sin_verificar, nota: "régimen exacto y relación con Toledo por comprobar"}
+      - {diocesis: Priorato de las Órdenes Militares, desde: 1875, hasta: 1980, estado: secundario, fuente: PRIORATO}
+      - {diocesis: Ciudad Real, desde: 1980, estado: secundario, fuente: PRIORATO}
+    archivo: [AHDCR, PARROQUIA]
+    nota: "Dos parroquias históricas, Santa María y San Pedro (sin verificar). PARES: AHN OM-CABALLEROS_CALATRAVA con naturales de Daimiel (verificado, sin imagen en la muestra)."
+  - id: viso-del-marques
+    nombre: Viso del Marqués
+    variantes: [Viso del Marques, El Viso]
+    provincia: Ciudad Real
+    diocesis:
+      - {diocesis: "Orden de Calatrava (territorio de órdenes)", hasta: 1875, estado: sin_verificar, nota: "señorío del marqués de Santa Cruz desde el XVI; jurisdicción eclesiástica por comprobar"}
+      - {diocesis: Priorato de las Órdenes Militares, desde: 1875, hasta: 1980, estado: secundario, fuente: PRIORATO}
+      - {diocesis: Ciudad Real, desde: 1980, estado: secundario, fuente: PRIORATO}
+    archivo: [AHDCR, PARROQUIA]
+    nota: "Archivo General de la Marina «Álvaro de Bazán» está en el palacio de Viso del Marqués (no es archivo parroquial)."
+  - {id: linares, nombre: Linares, provincia: Jaén,
+     diocesis: [{diocesis: Jaén, estado: inferido}], archivo: [AHDJ, PARROQUIA],
+     nota: "Protocolos: AHP de Jaén y, en parte, el archivo del distrito notarial de Linares (secundario)."}
+  - {id: jabalquinto, nombre: Jabalquinto, provincia: Jaén,
+     diocesis: [{diocesis: Jaén, estado: inferido}], archivo: [AHDJ, PARROQUIA],
+     nota: "Expedientes matrimoniales 1603–1900 en el AHDJ (secundario). PARES: Archivo de los marqueses de Jabalquinto en la Nobleza (verificado)."}
+  - {id: lupion, nombre: Lupión, variantes: [Lupion], provincia: Jaén,
+     diocesis: [{diocesis: Jaén, estado: inferido}], archivo: [AHDJ, PARROQUIA]}
+  - {id: sabiote, nombre: Sabiote, provincia: Jaén,
+     diocesis: [{diocesis: Jaén, estado: inferido}], archivo: [AHDJ, PARROQUIA]}

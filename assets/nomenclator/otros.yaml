@@ -1,0 +1,65 @@
+# Nomenclátor: lugares fuera de los módulos regionales (módulo genérico) y lugares extranjeros.
+# Casi todo aquí es "inferido" o "sin_verificar": son lugares con pocas partidas en los árboles. Comprobar antes
+# de planificar una búsqueda en ellos.
+# Fechas generales SIN VERIFICAR (comprobar en la primera búsqueda que dependa de ellas):
+#   * Madrid y su provincia: arzobispado de Toledo hasta la creación de Madrid-Alcalá (1885); Getafe y Alcalá, 1991.
+#   * País Vasco: Álava y Vizcaya, obispado de Calahorra; Guipúzcoa, mayormente Pamplona (el oeste, Calahorra);
+#     obispado de Vitoria desde 1862; San Sebastián y Bilbao desde 1949–1950.
+#   * La Rioja: Calahorra y La Calzada (hoy Calahorra y La Calzada-Logroño).
+
+region: otros
+lugares:
+  - {id: madrid, nombre: Madrid, provincia: Madrid,
+     diocesis: [{diocesis: Toledo, hasta: 1885, estado: sin_verificar}, {diocesis: Madrid-Alcalá / Madrid, desde: 1885, estado: sin_verificar}],
+     archivo: [PARROQUIA], nota: "Decenas de parroquias: identificar la de cada partida. Archivo Histórico de Protocolos de Madrid para notariales."}
+  - {id: aranjuez, nombre: Aranjuez, provincia: Madrid,
+     diocesis: [{diocesis: Toledo, hasta: 1885, estado: sin_verificar}, {diocesis: Madrid-Alcalá, desde: 1885, hasta: 1991, estado: sin_verificar}, {diocesis: Getafe, desde: 1991, estado: sin_verificar}],
+     archivo: [PARROQUIA], nota: "Real Sitio: hubo parroquia real (jurisdicción palatina, sin verificar)."}
+  - {id: leganes, nombre: Leganés, variantes: [Leganes], provincia: Madrid,
+     diocesis: [{diocesis: Toledo, hasta: 1885, estado: sin_verificar}, {diocesis: Madrid-Alcalá, desde: 1885, hasta: 1991, estado: sin_verificar}, {diocesis: Getafe, desde: 1991, estado: sin_verificar}],
+     archivo: [PARROQUIA]}
+  - {id: torrelaguna, nombre: Torrelaguna, provincia: Madrid,
+     diocesis: [{diocesis: Toledo, hasta: 1885, estado: sin_verificar}, {diocesis: "Madrid-Alcalá (después, la que corresponda)", desde: 1885, estado: sin_verificar}],
+     archivo: [PARROQUIA]}
+  - {id: yepes, nombre: Yepes, provincia: Toledo,
+     diocesis: [{diocesis: Toledo, estado: inferido}], archivo: [PARROQUIA]}
+  - {id: alcanadre, nombre: Alcanadre, provincia: La Rioja,
+     diocesis: [{diocesis: Calahorra, estado: inferido}], archivo: [ADC-LOG, PARROQUIA]}
+  - {id: ausejo, nombre: Ausejo, provincia: La Rioja,
+     diocesis: [{diocesis: Calahorra, estado: inferido}], archivo: [ADC-LOG, PARROQUIA]}
+  - {id: el-villar-de-arnedo, nombre: El Villar de Arnedo, provincia: La Rioja,
+     diocesis: [{diocesis: Calahorra, estado: inferido}], archivo: [ADC-LOG, PARROQUIA]}
+  - {id: aldeanueva-de-ebro, nombre: Aldeanueva de Ebro, variantes: [Aldeanueva], provincia: La Rioja,
+     diocesis: [{diocesis: Calahorra, estado: inferido}], archivo: [ADC-LOG, PARROQUIA],
+     nota: "El lugar de Gramps se llama solo «Aldeanueva»: las coordenadas apuntan a Aldeanueva de Ebro; confirmarlo."}
+  - {id: santa-cruz-de-campezo, nombre: Santa Cruz de Campezo, variantes: [Campezo, Kanpezu], provincia: Álava,
+     diocesis: [{diocesis: Calahorra, hasta: 1862, estado: sin_verificar}, {diocesis: Vitoria, desde: 1862, estado: sin_verificar}],
+     archivo: [PARROQUIA]}
+  - {id: segura-gipuzkoa, nombre: Segura, provincia: Guipúzcoa,
+     diocesis: [{diocesis: Pamplona, hasta: 1862, estado: sin_verificar, nota: "no localizado en el texto de P1753"}, {diocesis: Vitoria, desde: 1862, hasta: 1949, estado: sin_verificar}, {diocesis: San Sebastián, desde: 1949, estado: sin_verificar}],
+     archivo: [PARROQUIA], nota: "Los libros de Guipúzcoa están en gran parte digitalizados en el archivo diocesano de San Sebastián (sin verificar)."}
+  - {id: guipuzcoa, nombre: Guipúzcoa, variantes: [Gipuzkoa], provincia: Guipúzcoa, tipo: provincia (sin lugar concreto),
+     diocesis: [{diocesis: "según el lugar", estado: sin_verificar}], archivo: [],
+     nota: "Lugar de Gramps a nivel de provincia: localizar el pueblo antes de buscar."}
+  - {id: bilbao, nombre: Bilbao, provincia: Vizcaya,
+     diocesis: [{diocesis: Calahorra, hasta: 1862, estado: sin_verificar}, {diocesis: Vitoria, desde: 1862, hasta: 1949, estado: sin_verificar}, {diocesis: Bilbao, desde: 1949, estado: sin_verificar}],
+     archivo: [PARROQUIA], nota: "Libros de Vizcaya centralizados y digitalizados en el Archivo Histórico Eclesiástico de Bizkaia (sin verificar)."}
+  - {id: palma-de-mallorca, nombre: Palma de Mallorca, variantes: [Palma, Ciutat de Mallorca], provincia: Baleares,
+     diocesis: [{diocesis: Mallorca, estado: inferido}], archivo: [PARROQUIA]}
+  - {id: mojacar, nombre: Mojácar, variantes: [Mojacar], provincia: Almería,
+     diocesis: [{diocesis: Almería, estado: inferido}], archivo: [PARROQUIA]}
+  - {id: santiago-de-compostela, nombre: Santiago de Compostela, variantes: [Santiago], provincia: La Coruña,
+     diocesis: [{diocesis: Santiago, estado: inferido}], archivo: [PARROQUIA],
+     nota: "Muchas parroquias: identificar la de cada partida."}
+
+  # --- Lugares extranjeros: la skill se para en la frontera (ver references/extranjeros.md).
+  - {id: osiglia, nombre: Osiglia, pais: Italia, provincia: Savona (Liguria), tipo: extranjero,
+     nota: "Rastro en Italia: skill genealogia-es-it."}
+  - {id: calizzano, nombre: Calizzano, pais: Italia, provincia: Savona (Liguria), tipo: extranjero,
+     nota: "Rastro en Italia: skill genealogia-es-it."}
+  - {id: legino, nombre: Legino, pais: Italia, provincia: Savona (Liguria), tipo: extranjero,
+     nota: "Barrio de Savona. Rastro en Italia: skill genealogia-es-it."}
+  - {id: san-salvatore-monferrato, nombre: San Salvatore Monferrato, pais: Italia, provincia: Alessandria (Piamonte), tipo: extranjero,
+     nota: "Rastro en Italia: skill genealogia-es-it."}
+  - {id: palermo, nombre: Palermo, pais: Italia, provincia: Palermo (Sicilia), tipo: extranjero,
+     nota: "Sicilia queda fuera del foco de genealogia-es-it (norte de Italia): avisar al usuario."}

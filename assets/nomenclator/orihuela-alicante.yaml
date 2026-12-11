@@ -1,0 +1,130 @@
+# Nomenclátor: diócesis de Orihuela-Alicante y pueblos alicantinos del arzobispado de Valencia.
+# Reglas (AP-2022 y CH-ORI, verificados):
+#   * Antes de 1564: al sur de la frontera Biar–Busot, obispado de Cartagena; al norte, Valencia.
+#   * 14-7-1564: Orihuela se crea con todas las poblaciones de Cartagena en el reino de Valencia (+ Caudete y Ayora).
+#   * 1954: Villena, Sax y El Encín pasan de Cartagena a Orihuela; Ayora, de Orihuela a Valencia.
+#   * 1957 (decreto de 6 de junio; efectivo el 1 de octubre según MV-1957): los arciprestazgos de Jijona,
+#     Villajoyosa y Callosa d'en Sarrià (menos Benissa) pasan de Valencia a Orihuela.
+#   * 1959: nombre Orihuela-Alicante.
+# Los pueblos al sur de la línea llevan "inferido" para el periodo 1564–hoy: se deduce de la regla de 1564, no de
+# una lista de parroquias. Los que están cerca de la línea (Ibi, Tibi, Busot, Torremanzanas) quedan sin verificar.
+# Custodia: el ADO conserva copias digitales de las parroquias del obispado y originales de cuatro de Orihuela;
+# los originales, en cada parroquia. Pueblos de Valencia: parroquia o servicio diocesano (SDAP-VAL).
+# Catastro de Ensenada: no existe (Corona de Aragón).
+
+region: orihuela-alicante
+lugares:
+  - id: alicante
+    nombre: Alicante
+    variantes: [Alacant]
+    provincia: Alicante
+    parroquias:
+      - {nombre: Santa María, estado: secundario}
+      - {nombre: "San Nicolás de Bari (colegiata; concatedral desde 1959)", estado: secundario}
+    diocesis:
+      - {diocesis: Cartagena, hasta: 1564, estado: inferido, fuente: AP-2022}
+      - {diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}
+    archivo: [ADO, PARROQUIA]
+    nota: "No supongas solo dos parroquias: el término parroquial de Santa María era mayor que el municipal y hubo parroquias y ayudas de parroquia en la huerta (sin verificar). Archivo Municipal (Matrícula de los Tabarquinos 1769) y AHP de Alicante (protocolos desde 1707): ver regiones/orihuela-alicante.md."
+  - id: orihuela
+    nombre: Orihuela
+    variantes: [Oriola]
+    provincia: Alicante
+    parroquias:
+      - {nombre: El Salvador y Santa María (catedral), estado: secundario}
+      - {nombre: Santiago, estado: verificado, fuente: ENCUESTA}
+      - {nombre: Santas Justa y Rufina, estado: verificado, fuente: ENCUESTA}
+      - {nombre: La Aparecida (pedanía), estado: verificado, fuente: ENCUESTA}
+      - {nombre: Los Desamparados (pedanía), estado: verificado, fuente: ENCUESTA}
+    diocesis:
+      - {diocesis: Cartagena, hasta: 1564, estado: inferido, fuente: AP-2022}
+      - {diocesis: Orihuela, desde: 1564, estado: verificado, fuente: CH-ORI, nota: "sede"}
+    archivo: [ADO]
+    nota: "El ADO guarda los originales de Santiago, Santas Justa y Rufina, la Aparecida y los Desamparados."
+  - {id: benejuzar, nombre: Benejúzar, variantes: [Benejuzar],provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA],
+     nota: "Benejúzar y Benijófar son pueblos distintos de la Vega Baja: no los confundas."}
+  - {id: bigastro, nombre: Bigastro, provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA],
+     nota: "Fundación del siglo XVIII (del cabildo de Orihuela); antes, término de Orihuela (sin verificar la fecha de su parroquia)."}
+  - {id: almoradi, nombre: Almoradí, variantes: [Almoradi], provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA],
+     nota: "Terremoto de 1829: daños graves en la Vega Baja; comprobar la conservación de los libros."}
+  - {id: san-miguel-de-salinas, nombre: San Miguel de Salinas, provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA]}
+  - {id: guardamar, nombre: Guardamar del Segura, variantes: [Guardamar], provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA]}
+  - {id: formentera-del-segura, nombre: Formentera del Segura, variantes: [Formentera], provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA]}
+  - {id: jacarilla, nombre: Jacarilla, provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA]}
+  - {id: molins, nombre: Molins, provincia: Alicante, tipo: pedanía de Orihuela,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA],
+     nota: "Comprobar qué parroquia servía a Molins en cada época (sin verificar)."}
+  - {id: elche, nombre: Elche, variantes: [Elx], provincia: Alicante,
+     diocesis: [{diocesis: Cartagena, hasta: 1564, estado: inferido, fuente: AP-2022}, {diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}],
+     archivo: [ADO, PARROQUIA],
+     nota: "El Archivo Histórico Municipal ofrece en línea el registro civil municipal de 1841–1870 (nacimientos, matrimonios, defunciones), actas 1736–1924 y padrones (secundario; URL del archivo sin localizar)."}
+  - {id: crevillente, nombre: Crevillente, variantes: [Crevillent], provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA]}
+  - {id: aspe, nombre: Aspe, provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA]}
+  - {id: novelda, nombre: Novelda, provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA]}
+  - {id: monforte-del-cid, nombre: Monforte del Cid, variantes: [Monforte], provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA]}
+  - {id: agost, nombre: Agost, provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA]}
+  - {id: san-juan-de-alicante, nombre: San Juan de Alicante, variantes: [Sant Joan d'Alacant, San Juan], provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA]}
+  - {id: muchamiel, nombre: Muchamiel, variantes: [Mutxamel], provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA]}
+  - {id: san-vicente-del-raspeig, nombre: San Vicente del Raspeig, variantes: [Sant Vicent del Raspeig], provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA],
+     nota: "Fue partida de Alicante hasta su segregación (1848, sin verificar): partidas antiguas pueden estar en parroquias de Alicante."}
+  - {id: el-campello, nombre: El Campello, variantes: [Campello], provincia: Alicante,
+     diocesis: [{diocesis: Orihuela, desde: 1564, estado: inferido, fuente: AP-2022}], archivo: [ADO, PARROQUIA],
+     nota: "Segregado de Alicante en 1901 (sin verificar): antes, partidas en parroquias de Alicante."}
+  - {id: sax, nombre: Sax, provincia: Alicante,
+     diocesis: [{diocesis: Cartagena, hasta: 1954, estado: verificado, fuente: CH-ORI}, {diocesis: Orihuela, desde: 1954, estado: verificado, fuente: CH-ORI}],
+     archivo: [ADCM, PARROQUIA], nota: "Documentación diocesana anterior a 1954, en Murcia (Cartagena)."}
+  - id: jijona
+    nombre: Jijona
+    variantes: [Xixona]
+    provincia: Alicante
+    diocesis:
+      - {diocesis: Valencia, hasta: 1957, estado: verificado, fuente: AP-2022, nota: "arciprestazgo de Jijona; MV-1957 da el 1-10-1957 como fecha de efecto; CH-ORI lo registra el 6-6-1957"}
+      - {diocesis: Orihuela, desde: 1957, estado: verificado, fuente: AP-2022}
+    archivo: [PARROQUIA, SDAP-VAL, ADO]
+    nota: "Para 1564–1957 los expedientes matrimoniales y la documentación de curia están en Valencia, no en Orihuela. Dónde están hoy los libros parroquiales antiguos (parroquia, Valencia o copia en el ADO): sin verificar."
+  - {id: torremanzanas, nombre: Torremanzanas, variantes: [La Torre de les Maçanes], provincia: Alicante,
+     diocesis: [{diocesis: Valencia, hasta: 1957, estado: sin_verificar, nota: "al norte de la línea Biar–Busot, junto a Jijona; probable arciprestazgo de Jijona"}, {diocesis: Orihuela, desde: 1957, estado: sin_verificar}],
+     archivo: [PARROQUIA, SDAP-VAL]}
+  - {id: ibi, nombre: Ibi, provincia: Alicante,
+     diocesis: [{diocesis: Valencia, hasta: 1957, estado: sin_verificar, nota: "al norte de la línea Biar–Busot"}, {diocesis: Orihuela, desde: 1957, estado: sin_verificar}],
+     archivo: [PARROQUIA, SDAP-VAL]}
+  - {id: tibi, nombre: Tibi, provincia: Alicante,
+     diocesis: [{diocesis: sin_verificar, estado: sin_verificar, nota: "junto a la línea Biar–Busot: comprobar si era Orihuela o Valencia"}],
+     archivo: [PARROQUIA]}
+  - {id: busot, nombre: Busot, provincia: Alicante,
+     diocesis: [{diocesis: sin_verificar, estado: sin_verificar, nota: "extremo de la línea Biar–Busot: comprobar"}],
+     archivo: [PARROQUIA]}
+  - {id: callosa-densarria, nombre: Callosa d'en Sarrià, variantes: [Callosa de Ensarriá, Callosa de Ensarria, Callosa d'Ensarrià], provincia: Alicante,
+     diocesis: [{diocesis: Valencia, hasta: 1957, estado: verificado, fuente: AP-2022, nota: "arciprestazgo de Callosa"}, {diocesis: Orihuela, desde: 1957, estado: verificado, fuente: AP-2022}],
+     archivo: [PARROQUIA, SDAP-VAL],
+     nota: "No confundir con Callosa de Segura (Vega Baja, Orihuela desde 1564)."}
+  - {id: benidorm, nombre: Benidorm, provincia: Alicante,
+     diocesis: [{diocesis: Valencia, hasta: 1957, estado: inferido, fuente: AP-2022, nota: "en el arciprestazgo de Villajoyosa o el de Callosa (sin verificar cuál)"}, {diocesis: Orihuela, desde: 1957, estado: inferido, fuente: AP-2022}],
+     archivo: [PARROQUIA, SDAP-VAL]}
+  - {id: muro-de-alcoy, nombre: Muro de Alcoy, variantes: [Muro d'Alcoi, Muro], provincia: Alicante,
+     diocesis: [{diocesis: Valencia, estado: secundario, fuente: ENCUESTA, nota: "sigue siendo del arzobispado de Valencia"}],
+     archivo: [PARROQUIA, SDAP-VAL]}
+  - {id: agres, nombre: Agres, provincia: Alicante,
+     diocesis: [{diocesis: Valencia, estado: secundario, fuente: ENCUESTA, nota: "sigue siendo del arzobispado de Valencia"}],
+     archivo: [PARROQUIA, SDAP-VAL]}
+  - {id: setla-de-nunyes, nombre: Setla de Nunyes, variantes: [Setla, Setla de Nuñes, Cela de Núñez], provincia: Alicante, tipo: pedanía de Muro de Alcoy,
+     diocesis: [{diocesis: Valencia, estado: inferido, fuente: ENCUESTA, nota: "como Muro de Alcoy"}],
+     archivo: [PARROQUIA, SDAP-VAL]}
+  - {id: lorcha, nombre: Lorcha, variantes: [L'Orxa], provincia: Alicante,
+     diocesis: [{diocesis: Valencia, estado: inferido, nota: "comarca del Comtat, al norte de la línea"}],
+     archivo: [PARROQUIA, SDAP-VAL]}

@@ -1,0 +1,92 @@
+# Nomenclátor: Navarra. Esquema y estados en _fuentes.yaml.
+# Regla general (NA-HIST, verificado): hasta 1955 Navarra se repartía entre Pamplona, Calahorra (zona de Viana,
+# valle de Aguilar, Amescoa Alta), Tarazona (ribera tudelana; Tudela diócesis desde 1783) y Zaragoza (Cortes).
+# Todos los lugares de esta lista con folio de P1753 eran del obispado de Pamplona en 1753.
+# Diócesis actual de todos: Pamplona y Tudela (archidiócesis desde 1956). Custodia por defecto: ADP.
+
+region: navarra
+lugares:
+  - {id: lerin, nombre: Lerín, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 74v (abad: el obispo de Pamplona)"}],
+     archivo: ADP}
+  - {id: sesma, nombre: Sesma, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 114r"}], archivo: ADP}
+  - {id: mendavia, nombre: Mendavia, provincia: Navarra,
+     parroquias: [{nombre: San Juan Bautista, estado: secundario}],
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 85v (abad: el monasterio de Irache)"}],
+     archivo: ADP,
+     nota: "No figura entre los pueblos que pasaron de Calahorra en 1955 (NA-1955), coherente con P1753."}
+  - {id: larraga, nombre: Larraga, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 75r (priorato)"}], archivo: ADP}
+  - {id: arroniz, nombre: Arróniz, variantes: [Arroniz], provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 16v"}], archivo: ADP}
+  - {id: piedramillera, nombre: Piedramillera, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 104v"}], archivo: ADP}
+  - {id: miranda-de-arga, nombre: Miranda de Arga, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 87r"}], archivo: ADP}
+  - {id: sanguesa, nombre: Sangüesa, variantes: [Sanguesa, Zangoza], provincia: Navarra,
+     parroquias: [{nombre: Santa María, estado: verificado}, {nombre: "Santiago (con San Salvador anexa)", estado: verificado},
+                  {nombre: San Andrés (extramuros), estado: verificado}],
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 110v: tres parroquias y cuatro iglesias"}],
+     archivo: ADP}
+  - {id: carcar, nombre: Cárcar, variantes: [Carcar], provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 32v"}], archivo: ADP,
+     nota: "FamilySearch tiene microfilm 1580–1970 (secundario, encuesta)."}
+  - {id: lodosa, nombre: Lodosa, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 74r"}], archivo: ADP,
+     nota: "FamilySearch: 1673–1982 (secundario, encuesta)."}
+  - {id: learza, nombre: Learza, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 73v"}], archivo: ADP}
+  - {id: irurre, nombre: Irurre, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 62v"}], archivo: ADP}
+  - {id: allo, nombre: Allo, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 16v"}], archivo: ADP}
+  - {id: andosilla, nombre: Andosilla, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 17v (priorato)"}], archivo: ADP}
+  - {id: pamplona, nombre: Pamplona, variantes: [Iruña, Iruñea], provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: sin_verificar, nota: "sede del obispado; P1753 no trae las parroquias de la ciudad en la lista alfabética"}],
+     archivo: ADP, nota: "Varias parroquias (San Juan Bautista/catedral, San Saturnino, San Nicolás, San Lorenzo…): identificar la de cada partida. FamilySearch: San Juan Bautista 1524–1925 (secundario)."}
+  - {id: mendigorria, nombre: Mendigorría, variantes: [Mendigorria], provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 87r"}], archivo: ADP}
+  - {id: los-arcos, nombre: Los Arcos, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 73v (abad: el obispo de Pamplona)"}], archivo: ADP}
+  - {id: uztarroz, nombre: Uztárroz, variantes: [Uztarroz, Ustarroz, Uztarroze], provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "«Ustarroz», f. 122v (distinto de Ustarroz de Egüés, f. 125r)"}], archivo: ADP}
+  - {id: peralta, nombre: Peralta, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 104v"}], archivo: ADP}
+  - {id: urroz-villa, nombre: Urroz-Villa, variantes: [Urroz, Urroz Villa], provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: sin_verificar, nota: "no localizado en el texto de P1753 (no confundir con Urroz de Linzoáin ni Urroz del valle de Lerín)"}],
+     archivo: ADP}
+  - {id: huarte, nombre: Huarte, variantes: [Uharte, Huarte de Pamplona], provincia: Navarra,
+     parroquias: [{nombre: San Juan, estado: verificado}, {nombre: San Esteban, estado: verificado}],
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "«Huarte de Pamplona», f. 56v"}], archivo: ADP,
+     nota: "No confundir con Huarte-Araquil (f. 56v, otra entrada)."}
+  - {id: cirauqui, nombre: Cirauqui, variantes: [Zirauqui, Zirauki], provincia: Navarra,
+     parroquias: [{nombre: San Román, estado: verificado}, {nombre: Santa Catalina de Aniz, estado: verificado}],
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "«Zirauqui», f. 139v"}], archivo: ADP}
+  - {id: azagra, nombre: Azagra, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 17v"}], archivo: ADP}
+  - {id: berbinzana, nombre: Berbinzana, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 28r (abad: el monasterio de Nájera)"}], archivo: ADP}
+  - {id: ollogoyen, nombre: Ollogoyen, variantes: [Ollogoien, Olloki], provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "«Ollogoien», f. 97v"}], archivo: ADP}
+  - {id: estella, nombre: Estella, variantes: [Lizarra, Estella-Lizarra], provincia: Navarra,
+     parroquias: [{nombre: San Pedro de la Rúa, estado: verificado}, {nombre: El Sepulcro, estado: verificado},
+                  {nombre: San Juan Bautista, estado: verificado}, {nombre: San Miguel, estado: verificado},
+                  {nombre: Santa María, estado: verificado}, {nombre: San Pedro de Lizarra, estado: verificado}],
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 40v: seis parroquias y la basílica del Puy"}],
+     archivo: ADP}
+  - {id: villafranca-navarra, nombre: Villafranca, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: sin_verificar, nota: "no localizado en el texto de P1753"}], archivo: ADP,
+     nota: "Comprobar en Gramps que se trata de Villafranca (Navarra) por las coordenadas."}
+  - {id: mendaza, nombre: Mendaza, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 85r"}], archivo: ADP}
+  - {id: mendilibarri, nombre: Mendilibarri, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 85r"}], archivo: ADP}
+  - {id: murieta, nombre: Murieta, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 85r"}], archivo: ADP}
+  - {id: mirafuentes, nombre: Mirafuentes, provincia: Navarra,
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 85v"}], archivo: ADP}
+  - {id: puente-la-reina, nombre: Puente la Reina, variantes: [Gares, Puente la Reina-Gares], provincia: Navarra,
+     parroquias: [{nombre: Santiago, estado: verificado}, {nombre: San Pedro, estado: verificado}],
+     diocesis: [{diocesis: Pamplona, estado: verificado, fuente: P1753, ref: "f. 105r (dos parroquias unidas)"}], archivo: ADP}

@@ -1,0 +1,114 @@
+# Fuentes y archivos citados en el nomenclátor. Conocimiento público, sin datos personales.
+#
+# Estados de cada dato (campo `estado`):
+#   verificado  la fuente se abrió y lo dice expresamente (se da la fuente y, si se puede, la página o el folio)
+#   secundario  lo dice una obra secundaria o un resumen de buscador; vale como pista fuerte, no como prueba
+#   inferido    deducido de un dato verificado (p. ej. un límite de diócesis); explícalo si una conclusión depende de ello
+#   sin_verificar  conocimiento general no comprobado: comprobar antes de usarlo
+#
+# `consulta` de un archivo: vía habitual de consulta de sus libros (repositorio y soporte de Gramps), que
+# `informe-gramps` propone como segundo repositorio; el usuario la corrige si consultó en otro sitio.
+#
+# Las fechas `desde`/`hasta` son años; null = desde siempre / hasta hoy dentro del ámbito de la skill.
+
+fuentes:
+  P1753:
+    cita: "Libro del Obispado de Pamplona. Real Patronato. 1753 (respuesta del obispo Gaspar de Miranda y Argaiz al Catastro de Ensenada), ed. paleográfica de A. Prada Santamaría, J. L. Sales Tirapu y J. Á. Garro Mujika"
+    url: https://artxiboa.mendezmende.org/documentos/divulgacion_trabajos/LIBRODELOBISPADODEPAMPLONA.pdf
+    nota: "Lista todas las parroquias y abadías del obispado en 1753, por orden alfabético, con el folio del original. Leído el 2026-12-04."
+  O1892:
+    cita: "Cuadro sinóptico de las parroquias del obispado de Oviedo según la circunscripción hecha por el Excmo. y Rmo. Sr. Dr. D. F. R. Martínez Vigil, obispo de esta diócesis, con la aprobación de S. M. Oviedo: Vicente Brid, 1892"
+    url: https://bibliotecavirtual.asturias.es/i18n/catalogo_imagenes/grupo.cmd?path=4006978
+    nota: "Parroquias por arciprestazgo con advocación y filiales; incluye los arciprestazgos leoneses del obispado (Laceana, Babia Alta, Babia Baja, Omaña, Gordón…). Leído el 2026-12-04."
+  OV-WIKI:
+    cita: "Archidiócesis de Oviedo (es.wikipedia), sección sobre la reorganización de 1954"
+    url: https://es.wikipedia.org/wiki/Archidi%C3%B3cesis_de_Oviedo
+    nota: "Antes de 1954 Oviedo tenía en León los arciprestazgos de Laciana, Babia Alta, Babia Baja, Luna, Tercia, Gordón, Omaña, Riello, Carbajales, Alba, Ordás, Armellada, Toral y Valencia de Don Juan; 165 parroquias pasaron a León. Leído (encuesta de fuentes, 2026-12-04)."
+  NA-HIST:
+    cita: "Archidiócesis de Pamplona y Tudela, «Historia»"
+    url: https://iglesianavarra.org/historia-2/
+    nota: "En 1955 se incorporaron a Pamplona las parroquias navarras de Calahorra, Tarazona y Zaragoza; Tudela, diócesis desde 1783, administrada por Tarazona desde 1858 y por Pamplona desde 1955. Leído (encuesta, 2026-12-04)."
+  NA-1955:
+    cita: "Decreto consistorial «Cesaraugustanae et aliarum» (1955); lista de pueblos procedentes de Calahorra según la Gran Enciclopedia de Navarra"
+    url: http://www.enciclopedianavarra.com/?page_id=16189
+    nota: "Resumen de buscador: de Calahorra pasaron Aguilar de Codés, Aranarache, Aras, Armañanzas, Azuelo, Bargota, Cabredo, Desojo, El Busto, Espronceda, Eulate, Genevilla, Lapoblación y Meano, Larraona, Marañón, Sansol, Torralba, Torres del Río, Viana (y Barrio Recajo) y Zúñiga. La fecha (2 de septiembre o 2 de diciembre de 1955) difiere según la fuente. La página rechazó la conexión."
+  CH-ORI:
+    cita: "Catholic-Hierarchy, Diocese of Orihuela-Alicante, Historical Summary"
+    url: https://www.catholic-hierarchy.org/diocese/dorih.html
+    nota: "1564 erección desde Cartagena; 1949 Caudete a Albacete; 14-3-1954 Villena (Santiago y Santa María), Sax y El Encín desde Cartagena y Ayora a Valencia; 6-6-1957 territorio desde Valencia; 9-3-1959 nombre Orihuela-Alicante. Leído el 2026-12-04."
+  AP-2022:
+    cita: "J. Payá, «De Cartago a Orihuela-Alicante: la organización eclesiástica del territorio», Alicante Plaza, 4-2-2022"
+    url: https://alicanteplaza.es/de-cartago-a-orihuela-alicante-la-organizacion-eclesiastica-del-territorio
+    nota: "1564: todas las poblaciones de Cartagena en el reino de Valencia, más Caudete y Ayora (44 parroquias). Al sur de la frontera Biar–Busot (1244) Cartagena; al norte, Valencia. Decreto de 6-6-1957: los arciprestazgos de Jijona, Villajoyosa y Callosa d'en Sarrià pasan a Orihuela, que cede Ayora a Valencia. Leído el 2026-12-04."
+  MV-1957:
+    cita: "J. Martínez Valls, tesis sobre el sínodo de 1600 (Universidad de Murcia, 2013)"
+    url: https://digitum.um.es/digitum/bitstream/10201/37295/1/Tesis%20revisada%2018%20septiembre%202013.pdf
+    nota: "Resumen de buscador: los arciprestazgos de Villajoyosa, Jijona y Callosa de Ensarriá (excepto Benisa) pasaron de Valencia a Orihuela el 1 de octubre de 1957."
+  PRIORATO:
+    cita: "Catholic-Hierarchy, Diocese of Ciudad Real (página no abierta; URL por localizar)"
+    url: null
+    nota: "Resumen de buscador (encuesta):Priorato de las Órdenes Militares erigido el 18-11-1875 (sede Ciudad Real); diócesis en 1980."
+  AST-GUIA:
+    cita: "Diócesis de Astorga, lista de parroquias (guía de archivos)"
+    url: https://www.diocesisastorga.es/recursos/caps.pdf
+    nota: "Resumen de buscador: incluye Anllares del Sil, Páramo del Sil y Primout; no Palacios del Sil."
+  ENCUESTA:
+    cita: "Encuesta de acceso a fuentes, 2026-12-04 (references/fuentes-acceso.md)"
+    nota: "Datos de custodia y acceso de cada archivo; ver ese archivo."
+
+archivos:
+  ADP:
+    nombre: Archivo Diocesano de Pamplona
+    contacto: "Sección de Registros Sacramentales (microfilme-digital), lunes a viernes 9:30–13:30 con cita (citaprevia@iglesianavarra.org); copias por escrito (archivo@iglesianavarra.org) con fecha exacta: «No se realizan búsquedas»"
+    estado: verificado
+    nota: "Libros sacramentales de Pamplona y Tudela en gran parte centralizados y microfilmados (secundario). Sin índice en línea."
+  ADT:
+    nombre: Archivos Eclesiásticos de Tudela
+    contacto: "jueves y viernes 10:00–13:15, archivo@palaciodecanaldetudela.com"
+    estado: verificado
+  ADC-LOG:
+    nombre: Archivo Diocesano de Calahorra y La Calzada-Logroño
+    estado: sin_verificar
+    nota: "Para las parroquias riojanas y las navarras que fueron de Calahorra antes de 1955 (expedientes y documentación diocesana anterior a 1955). Localizar sede y normas antes de planificar."
+  ADO:
+    nombre: Archivo Diocesano de Orihuela
+    consulta: {repositorio: Archivo Diocesano de Orihuela, soporte: Electronic, nota: "copias digitales (app «Archivo Digital»)", estado: verificado}
+    contacto: "C/ Mayor de Ramón y Cajal 24, Orihuela; app «Archivo Digital» con registro (fuera del alcance del agente); servicio de genealogías de pago con retrasos (2026)"
+    estado: verificado
+    nota: "Originales de Santiago, Santas Justa y Rufina, la Aparecida y los Desamparados (Orihuela); copias digitales del resto de parroquias del obispado. Índices sacramentales en arxparrvalencia.org/oriola_alacant (robots excluye a Claude: asistido). Normas diocesanas: lo de menos de 100 años, cerrado; búsquedas genealógicas solo de ascendientes directos con el primer o segundo apellido del solicitante."
+  SDAP-VAL:
+    nombre: Servicio Diocesano de Archivos Parroquiales del Arzobispado de Valencia
+    estado: sin_verificar
+    nota: "Índices en arxparrvalencia.org (robots excluye a ClaudeBot: asistido). Los libros, en las parroquias o centralizados según el caso: comprobar por parroquia."
+  ADCM:
+    nombre: Archivo Diocesano de Cartagena-Murcia
+    consulta: {repositorio: FamilySearch, soporte: Electronic, nota: "microfilmes digitalizados", estado: secundario}
+    estado: secundario
+    nota: "Origen de los microfilmes de FamilySearch («Spain, Diocese of Cartagena, Catholic Church Records, 1503-1969», colección 2345225, asistido). Índice sacramental de la diócesis en genae.org (antes indexacionmurcia.es), sin registro; robots.txt solo deja el buscador a Google y Bing: asistido (2026-12-05). Sin página web del archivo localizada."
+  AHDCR:
+    nombre: Archivo Histórico Diocesano de Ciudad Real
+    consulta: {repositorio: FamilySearch, soporte: Electronic, nota: "libros filmados por FamilySearch", estado: secundario}
+    contacto: "C/ Caballeros 5; lunes a viernes 11–13 con cita (archivo@diocesisciudadreal.es)"
+    estado: verificado
+    nota: "Libros parroquiales microfilmados por FamilySearch (secundario)."
+  AHDL:
+    nombre: Archivo Histórico Diocesano de León
+    estado: secundario
+    nota: "Sin catálogo en línea. Para Laciana y Babia, la documentación diocesana anterior a 1954 (expedientes matrimoniales, visitas) está en Oviedo."
+  AHDO:
+    nombre: Archivo Histórico Diocesano de Oviedo
+    contacto: "martes y jueves 16:00–18:45, viernes 10–13; citas solo por correo a citasarchivo@iglesiadeasturias.org el día 20 de cada mes para el siguiente; cerrado agosto–septiembre"
+    estado: verificado
+  ADA:
+    nombre: Archivo Diocesano de Astorga
+    contacto: "lunes a miércoles 9–13 con cita, máx. 3 personas; formulario en línea de solicitud de partidas"
+    estado: verificado
+  AHDJ:
+    nombre: Archivo Histórico Diocesano de Jaén
+    contacto: "invierno: lunes a jueves 16:30–19:30 y miércoles 10–13; verano: martes a jueves 10–13 y martes y miércoles 17–20; cerrado en agosto (archivohistorico@diocesisdejaen.es)"
+    estado: verificado
+    nota: "Expedientes matrimoniales de Jabalquinto 1603–1900 (secundario)."
+  PARROQUIA:
+    nombre: La propia parroquia
+    estado: sin_verificar
+    nota: "Custodia por defecto cuando no consta centralización; preguntar antes de ir."

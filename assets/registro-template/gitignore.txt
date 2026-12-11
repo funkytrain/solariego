@@ -1,0 +1,25 @@
+# Nunca se suben: entorno, cachés (aquí sí hay personas vivas), secretos, configuración local
+.venv/
+.cache/
+.secrets/
+__pycache__/
+.claude/settings.local.json
+**/config.local.yaml
+**/*.local.yaml
+
+# Proyectos: originales grandes y material aportado por el usuario, solo en local
+projects/*/downloads/*
+!projects/*/downloads/*.json
+!projects/*/downloads/.gitkeep
+projects/*/analysis/tiles/
+projects/*/info/
+
+# Informes para Gramps: abarcan todo el árbol (también vivos), solo en local
+arboles/*/propuestas/*.xlsx
+arboles/*/propuestas/*.gramps
+*.gramps
+*.ged
+!projects/*/report/*.ged
+
+# Calibración ciega: las opciones con nombres son solo para el usuario
+validacion/calibracion/*/secreto/

@@ -1,0 +1,10 @@
+# Dependencias de la skill solariego (venv propio del registro)
+requests
+beautifulsoup4
+PyYAML
+pillow
+markdown
+pymupdf
+gedcom7
+openpyxl
+rapidfuzz

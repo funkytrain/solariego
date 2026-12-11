@@ -1,0 +1,10 @@
+# Lo que solo se ve en sala, para las hojas de visita del registro (visitas/<archivo>.md). Lo escribe el agente;
+# `gr.py hoja-visita [archivo]` junta las entradas de todos los proyectos por archivo, las ordena por fondo, serie,
+# libro, años y folio, y lee los resultados que el usuario escriba en la hoja.
+#
+# Campos: archivo (clave de assets/nomenclator/_fuentes.yaml, p. ej. ADP, AHDJ; si no está, añade archivo_nombre),
+# fondo (parroquia, notario, sección), serie (Bautismos, Expedientes matrimoniales, Protocolos…), libro, anios,
+# folio, buscar (qué y de quién), persona (P#), pregunta (Q#), motivo (para qué), prioridad (1 alta – 3 baja),
+# estado (pendiente | visto | no_encontrado | descartado), resultado, id (V##, lo pone hoja-visita si falta),
+# fotos (lista de inbox/V##-…; la rellena hoja-visita al encontrar fotos con ese prefijo).
+visitas: []

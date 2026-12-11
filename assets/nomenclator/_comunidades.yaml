@@ -1,0 +1,75 @@
+# Provincia -> comunidad autónoma (organización territorial actual: provincias de 1833, estatutos de autonomía
+# 1979–1983; Ceuta y Melilla, ciudades autónomas desde 1995). Conocimiento público. Lo usa `gr.py informe-gramps`
+# para la jerarquía de lugares País > Comunidad autónoma > Provincia > Municipio. Fuera de España, la región va
+# entre paréntesis en el campo `provincia` del nomenclátor ("Savona (Liguria)").
+provincias:
+  Álava: País Vasco
+  Albacete: Castilla-La Mancha
+  Alicante: Comunidad Valenciana
+  Almería: Andalucía
+  Asturias: Principado de Asturias
+  Ávila: Castilla y León
+  Badajoz: Extremadura
+  Baleares: Islas Baleares
+  Barcelona: Cataluña
+  Burgos: Castilla y León
+  Cáceres: Extremadura
+  Cádiz: Andalucía
+  Cantabria: Cantabria
+  Castellón: Comunidad Valenciana
+  Ceuta: Ceuta
+  Ciudad Real: Castilla-La Mancha
+  Córdoba: Andalucía
+  Cuenca: Castilla-La Mancha
+  Gerona: Cataluña
+  Granada: Andalucía
+  Guadalajara: Castilla-La Mancha
+  Guipúzcoa: País Vasco
+  Huelva: Andalucía
+  Huesca: Aragón
+  Jaén: Andalucía
+  La Coruña: Galicia
+  La Rioja: La Rioja
+  Las Palmas: Canarias
+  León: Castilla y León
+  Lérida: Cataluña
+  Lugo: Galicia
+  Madrid: Comunidad de Madrid
+  Málaga: Andalucía
+  Melilla: Melilla
+  Murcia: Región de Murcia
+  Navarra: Comunidad Foral de Navarra
+  Orense: Galicia
+  Palencia: Castilla y León
+  Pontevedra: Galicia
+  Salamanca: Castilla y León
+  Santa Cruz de Tenerife: Canarias
+  Segovia: Castilla y León
+  Sevilla: Andalucía
+  Soria: Castilla y León
+  Tarragona: Cataluña
+  Teruel: Aragón
+  Toledo: Castilla-La Mancha
+  Valencia: Comunidad Valenciana
+  Valladolid: Castilla y León
+  Vizcaya: País Vasco
+  Zamora: Castilla y León
+  Zaragoza: Aragón
+# Otros nombres de la misma provincia (lenguas cooficiales, nombres antiguos) -> nombre de arriba.
+alias:
+  Araba: Álava
+  Alacant: Alicante
+  Oviedo: Asturias
+  Illes Balears: Baleares
+  Islas Baleares: Baleares
+  Santander: Cantabria
+  Castelló: Castellón
+  Girona: Gerona
+  Gipuzkoa: Guipúzcoa
+  A Coruña: La Coruña
+  Coruña: La Coruña
+  Logroño: La Rioja
+  Lleida: Lérida
+  Ourense: Orense
+  València: Valencia
+  Bizkaia: Vizcaya
