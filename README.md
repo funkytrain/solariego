@@ -91,9 +91,8 @@ Ten en cuenta que los documentos que le das a leer se envían a Claude, como tod
 - [`docs/guia.md`](docs/guia.md): guía de uso y todas las órdenes.
 - [`docs/casos.md`](docs/casos.md): qué se ha conseguido y qué no.
 - [`references/`](references/): el método y el conocimiento (paleografía, archivos, regiones).
-- Skills hermanas: [`genealogia-es-it`](https://github.com/funkytrain/genealogia-es-it-claude-skill), para familias del antiguo
-  Reino de Valencia con origen en el norte de Italia, y
-  [`genealogy-research`](https://github.com/funkytrain/genealogy-research-claude-skill), para Estados Unidos.
+- Skills hermanas, aún sin publicar: `genealogia-es-it`, para familias del antiguo Reino de Valencia con origen en el norte
+  de Italia, y `genealogy-research`, para Estados Unidos.
 - Conector opcional con GenHelper, de [Rayzes](https://github.com/funkytrain/rayzes).
 
 Licencia MIT: ver [`LICENSE`](LICENSE).
